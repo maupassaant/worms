@@ -1,0 +1,229 @@
+/*
+ * Worms — design tokens. SOURCE UNIQUE.
+ * Tout ce qui est couleur, typographie, espacement, rayon, ombre ou durée vit ici.
+ * Tailwind (bloc @theme), les composants, la page /design et les exports PDF/DOCX
+ * (via src/server/tokens.ts, qui lit ce fichier) en dérivent.
+ *
+ * Deux accents :
+ *  - l'accent de marque (--brand), neutre par défaut : identité et finitions, jamais de sens ;
+ *  - le vert (--green) : sens seulement (validé, vérifié, impact positif, focus).
+ */
+
+:root,
+[data-theme="light"] {
+  /* — Fonds : blanc. Les cartes se détachent par un trait et une ombre légère, pas par la teinte — */
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f5f5f4;
+  --surface-hover: #efefed;
+
+  /* — Traits — */
+  --line: #e6e6e3;
+  --line-strong: #cfcfcb;
+
+  /* — Texte : gris très foncé neutre, jamais noir pur — */
+  --ink: #1a1a1a;
+  --ink-2: #4f4f4d;
+  --ink-3: #6b6b68;
+  --ink-inverse: #ffffff;
+
+  /* — Vert Worms (invariant entre thèmes) — */
+  --green: #2f8f5b;
+  --green-ink: #1f6b43;
+  --green-tint: #e2efe6;
+  --green-line: #b9d8c4;
+
+  /*
+   * — Accent de marque —
+   * Neutre par défaut : un graphite proche de l'encre, pour que Worms ne porte l'identité d'aucun fonds.
+   * Un fonds règle le sien dans config/fund.json (theme.light / theme.dark) ; ces valeurs sont alors
+   * remplacées à l'exécution, à l'écran comme dans les exports.
+   * Identité et finitions : logo, bandeau haut, action principale, repère actif, filet sous les
+   * titres, survols. Jamais de sens : un risque se dit en --risk.
+   * --brand-solid : aplat qui porte du texte --ink-inverse (AA) ; --brand-line : bordure au survol.
+   */
+  --brand: #3a3a37;
+  --brand-solid: #3a3a37;
+  --brand-ink: #1a1a1a;
+  --brand-tint: #f0f0ee;
+  --brand-line: #c4c4bf;
+
+  /* — Sémantique sobre (jamais saturée) — */
+  --risk: #a13b25;
+  --risk-tint: #f5e4dd;
+  --risk-line: #e3c0b5;
+  --warn: #7f560c;
+  --warn-tint: #f3ead6;
+  --warn-line: #dfcfa6;
+  --info: #3d5670;
+  --info-tint: #e6ebf0;
+
+  /* — Ombres : douces, diffuses, neutres — */
+  --elev-1: 0 1px 2px rgba(20, 20, 20, 0.05);
+  --elev-2: 0 2px 6px rgba(20, 20, 20, 0.05), 0 12px 28px -12px rgba(20, 20, 20, 0.12);
+  --elev-3: 0 4px 12px rgba(20, 20, 20, 0.06), 0 28px 64px -20px rgba(20, 20, 20, 0.24);
+  --scrim: rgba(20, 20, 20, 0.28);
+  --glass: rgba(255, 255, 255, 0.88);
+
+  /* — Rayons — */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 20px;
+
+  /* — Mouvement — */
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+  --dur-slow: 250ms;
+  --curve-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --curve-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* — Typographie — */
+  --ff-sans: var(--font-geist-sans), "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ff-mono: var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+  --ff-serif: var(--font-geist-serif), "Iowan Old Style", Georgia, serif;
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 28px;
+  --fs-2xl: 40px;
+  --weight-regular: 400;
+  --weight-strong: 600;
+
+  /* — Espacement : base 4 px — */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #151513;
+  --surface: #1c1c19;
+  --surface-raised: #232320;
+  --surface-sunken: #10100e;
+  --surface-hover: #2a2a26;
+
+  --line: #2e2e2a;
+  --line-strong: #43433d;
+
+  --ink: #eceae3;
+  --ink-2: #b5b2a9;
+  --ink-3: #94918a;
+  --ink-inverse: #1f1f1c;
+
+  --green: #2f8f5b;
+  --green-ink: #6cc893;
+  --green-tint: #1b2a21;
+  --green-line: #2c4a39;
+
+  --brand: #d6d3ca;
+  --brand-solid: #c9c6bc;
+  --brand-ink: #f5f4ef;
+  --brand-tint: #2a2a27;
+  --brand-line: #55554f;
+
+  --risk: #e08a72;
+  --risk-tint: #2c1c17;
+  --risk-line: #55312a;
+  --warn: #d6a650;
+  --warn-tint: #2a2314;
+  --warn-line: #4d3f1f;
+  --info: #9bb3cd;
+  --info-tint: #1a2129;
+
+  --elev-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --elev-2: 0 2px 6px rgba(0, 0, 0, 0.3), 0 12px 28px -12px rgba(0, 0, 0, 0.5);
+  --elev-3: 0 4px 12px rgba(0, 0, 0, 0.35), 0 28px 64px -20px rgba(0, 0, 0, 0.7);
+  --scrim: rgba(0, 0, 0, 0.5);
+  --glass: rgba(28, 28, 25, 0.82);
+
+  color-scheme: dark;
+}
+
+/* Tailwind lit les tokens ci-dessus : aucune valeur n'est redéfinie ici. */
+@theme inline {
+  --color-*: initial;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-raised: var(--surface-raised);
+  --color-sunken: var(--surface-sunken);
+  --color-hover: var(--surface-hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-ink-inverse: var(--ink-inverse);
+  --color-green: var(--green);
+  --color-green-ink: var(--green-ink);
+  --color-green-tint: var(--green-tint);
+  --color-green-line: var(--green-line);
+  --color-brand: var(--brand);
+  --color-brand-solid: var(--brand-solid);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-line: var(--brand-line);
+  --color-risk: var(--risk);
+  --color-risk-tint: var(--risk-tint);
+  --color-risk-line: var(--risk-line);
+  --color-warn: var(--warn);
+  --color-warn-tint: var(--warn-tint);
+  --color-warn-line: var(--warn-line);
+  --color-info: var(--info);
+  --color-info-tint: var(--info-tint);
+  --color-scrim: var(--scrim);
+  --color-glass: var(--glass);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-sans: var(--ff-sans);
+  --font-mono: var(--ff-mono);
+  --font-serif: var(--ff-serif);
+
+  --text-2xs: var(--fs-2xs);
+  --text-2xs--line-height: 16px;
+  --text-xs: var(--fs-xs);
+  --text-xs--line-height: 16px;
+  --text-sm: var(--fs-sm);
+  --text-sm--line-height: 20px;
+  --text-base: var(--fs-base);
+  --text-base--line-height: 22px;
+  --text-md: var(--fs-md);
+  --text-md--line-height: 24px;
+  --text-lg: var(--fs-lg);
+  --text-lg--line-height: 28px;
+  --text-xl: var(--fs-xl);
+  --text-xl--line-height: 34px;
+  --text-2xl: var(--fs-2xl);
+  --text-2xl--line-height: 44px;
+
+  --font-weight-normal: var(--weight-regular);
+  --font-weight-strong: var(--weight-strong);
+
+  --radius-xs: var(--r-xs);
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+  --radius-xl: var(--r-xl);
+
+  --shadow-1: var(--elev-1);
+  --shadow-2: var(--elev-2);
+  --shadow-3: var(--elev-3);
+
+  --ease-out: var(--curve-out);
+  --ease-in-out: var(--curve-in-out);
+}

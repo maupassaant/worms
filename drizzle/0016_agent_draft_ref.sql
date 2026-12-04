@@ -1,0 +1,1 @@
+ALTER TABLE "agent_drafts" ADD COLUMN "ref" jsonb;

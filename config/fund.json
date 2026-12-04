@@ -1,0 +1,65 @@
+{
+  "$schema": "./fund.schema.json",
+  "name": "Example Capital",
+  "locale": "en",
+  "vehicles": [
+    {
+      "key": "impact-1",
+      "name": "Impact Fund I",
+      "vintage": 2026,
+      "currency": "EUR",
+      "status": "actif",
+      "committedM": 300,
+      "period": "2026 – 2031",
+      "thesis": {
+        "stages": [
+          "B",
+          "C",
+          "D"
+        ],
+        "ticketMin": 5,
+        "ticketMax": 30,
+        "geographies": [
+          "Europe"
+        ],
+        "sectors": [
+          "industrie",
+          "construction",
+          "agrifood",
+          "environnement",
+          "sante",
+          "inclusion"
+        ]
+      },
+      "thesisPublished": true,
+      "sourceUrl": "",
+      "sourceLabel": ""
+    },
+    {
+      "key": "growth-1",
+      "name": "Growth Fund I",
+      "vintage": 2016,
+      "currency": "EUR",
+      "status": "actif",
+      "committedM": 400,
+      "period": "2016 – 2021",
+      "thesis": {
+        "stages": [
+          "B",
+          "C",
+          "D"
+        ],
+        "ticketMin": 10,
+        "ticketMax": 40,
+        "geographies": [
+          "Europe",
+          "États-Unis"
+        ],
+        "sectors": []
+      },
+      "thesisPublished": false,
+      "sourceUrl": "",
+      "sourceLabel": ""
+    }
+  ]
+}

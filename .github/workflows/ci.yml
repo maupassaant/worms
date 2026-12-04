@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Types, tests, evaluations, translations, secrets
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the secret scan reads the whole Git history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - name: Gitleaks on the whole history
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks git --log-opts="--all" --redact --no-banner .
+
+  smoke:
+    name: Demo path in a browser, fresh database, no API key
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Start Worms
+        run: |
+          npm run reset
+          nohup npm start > server.log 2>&1 &
+          for i in $(seq 1 90); do curl -sf http://localhost:3000/api/health && exit 0; sleep 2; done
+          cat server.log; exit 1
+      - run: npm run smoke
+      - name: Server log
+        if: failure()
+        run: cat server.log
+
+  docker:
+    name: docker compose up
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build
+      - name: Wait for the health check
+        run: |
+          for i in $(seq 1 90); do curl -sf http://localhost:3000/api/health && exit 0; sleep 2; done
+          docker compose logs; exit 1
+      - run: docker compose down -v

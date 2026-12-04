@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-18",
+  "mode": "demo",
+  "scores": {
+    "6.1 Screening — champs de fiche remplis correctement": 100,
+    "6.1 Screening — champs chiffrés adossés à une source vérifiée": 100,
+    "6.1 Screening — critères de score cliquables vers leur source": 100,
+    "6.1 Screening — red flags du deal piège détectés et sourcés": 100,
+    "6.2 Impact — lignes de référentiel présentes (14 PAI, 7 DNSH et garanties)": 100,
+    "6.2 Impact — lignes « documenté » adossées à une source vérifiée": 100,
+    "6.3 Mémo — blocs chiffrés tracés vers une source": 100,
+    "6.3 Mémo — section risques non vide": 100,
+    "Traçabilité — citations retrouvées mot pour mot": 100,
+    "6.4 Q&A — recherche hybride : passage attendu dans les 6 premiers": 100,
+    "6.4 Q&A — réponses correctes et sourcées (jeu d'exemple précalculé)": 100,
+    "6.4 Q&A — questions sans réponse : aucune réponse inventée": 100,
+    "6.4 Q&A — mode extractif : abstention sur les questions sans réponse": 75,
+    "6.5 Portefeuille — mapping de libellés correct (règles, sans modèle)": 100,
+    "6.5 Portefeuille — nouveau reporting d'une société déjà mappée intégré sans intervention": 100
+  }
+}

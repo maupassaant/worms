@@ -1,0 +1,47 @@
+{
+  "name": "Growth à impact — thèse de démonstration",
+  "version": 5,
+  "description": "Sociétés technologiques européennes en croissance, dont l'impact est mesurable.",
+  "ticket": {
+    "minMEUR": 15,
+    "maxMEUR": 50,
+    "arrMinMEUR": 8
+  },
+  "themes": [
+    "industrie",
+    "construction",
+    "agrifood",
+    "environnement",
+    "sante",
+    "inclusion"
+  ],
+  "geographies": [
+    "france",
+    "europe-ouest",
+    "europe-nord",
+    "europe-sud",
+    "europe-est"
+  ],
+  "stages": {
+    "from": "B",
+    "to": "D"
+  },
+  "role": "both",
+  "questions": [
+    {
+      "key": "pret",
+      "label": "À quoi reconnaît-on une société prête pour le fonds ?",
+      "answer": "Un revenu récurrent d'au moins 8 M€ qui croît de plus de 40 % par an, et un impact déjà mesuré chez des clients, pas seulement promis."
+    },
+    {
+      "key": "passer",
+      "label": "Qu'est-ce qui fait passer à coup sûr ?",
+      "answer": "Un impact qui ne se mesure pas, un client qui pèse plus d'un tiers du revenu, ou une équipe sans direction financière après la série B."
+    },
+    {
+      "key": "choisir",
+      "label": "Pourquoi une société choisirait-elle ce fonds ?",
+      "answer": "Des industriels européens qui deviennent clients, et un accompagnement de la mesure d'impact jusqu'au reporting des investisseurs."
+    }
+  ]
+}

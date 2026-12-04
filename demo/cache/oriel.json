@@ -1,0 +1,5106 @@
+{
+ "cacheVersion": 1,
+ "slug": "oriel",
+ "name": "Oriel Carbon",
+ "legalName": "Oriel Carbon SAS",
+ "tagline": "Logiciel de comptabilité carbone et place de marché de crédits pour les ETI européennes",
+ "theme": "environnement",
+ "country": "France",
+ "city": "Lyon",
+ "foundedYear": 2019,
+ "website": "https://oriel-carbon.example",
+ "stage": "dd",
+ "inboxOnly": false,
+ "round": {
+  "name": "Série B",
+  "amountMEUR": 30,
+  "preMoneyMEUR": 120
+ },
+ "owner": "associate",
+ "documents": [
+  {
+   "key": "deck",
+   "filename": "Oriel_Deck_Serie_B_2026-10.pdf",
+   "title": "Oriel Carbon — Série B",
+   "category": "deck",
+   "inbox": false,
+   "period": null,
+   "sha256": "4fa5ac6890541af7ffb7b96487f20124313164fe9acdd5f4fa61597a1d1deec0",
+   "pages": 13,
+   "path": "demo/files/oriel/Oriel_Deck_Serie_B_2026-10.pdf"
+  },
+  {
+   "key": "dr-kpi",
+   "filename": "02_KPI_trimestriels_2024-2026.xlsx",
+   "title": "KPI trimestriels 2024-2026",
+   "category": "finance",
+   "inbox": false,
+   "period": null,
+   "sha256": "33b88ed30841b1a81df82a1cb71cd21e5f721969e16dc27f1efb60ae84121cd7",
+   "pages": 3,
+   "path": "demo/files/oriel/02_KPI_trimestriels_2024-2026.xlsx"
+  },
+  {
+   "key": "dr-comptes",
+   "filename": "03_Comptes_annuels_2025.pdf",
+   "title": "Comptes annuels — exercice clos le 31 décembre 2025",
+   "category": "finance",
+   "inbox": false,
+   "period": null,
+   "sha256": "dde7b851581505bd5862d3b7aeb2e5cfa46f92bedaca0f761d4baa1bf500d04b",
+   "pages": 2,
+   "path": "demo/files/oriel/03_Comptes_annuels_2025.pdf"
+  },
+  {
+   "key": "dr-clients",
+   "filename": "04_Liste_clients_2026-09.xlsx",
+   "title": "Liste des clients au 30 septembre 2026",
+   "category": "commercial",
+   "inbox": false,
+   "period": null,
+   "sha256": "1e1da4897b144c3d090e31be7c298a3dc931cf21ca2f2f78e3de6eb69ad8b408",
+   "pages": 2,
+   "path": "demo/files/oriel/04_Liste_clients_2026-09.xlsx"
+  },
+  {
+   "key": "dr-impact",
+   "filename": "05_Note_methodologique_impact.docx",
+   "title": "Note méthodologique — indicateurs d'impact",
+   "category": "impact",
+   "inbox": false,
+   "period": null,
+   "sha256": "5a203004d57e6164f5bfa6a21b7c2af3ba4ec45e82fa19b1a3dbeb88fa39ffb4",
+   "pages": 1,
+   "path": "demo/files/oriel/05_Note_methodologique_impact.docx"
+  },
+  {
+   "key": "dr-pv",
+   "filename": "06_PV_conseil_2026-06-18.pdf",
+   "title": "Procès-verbal du conseil d'administration du 18 juin 2026",
+   "category": "juridique",
+   "inbox": false,
+   "period": null,
+   "sha256": "4e9ea63c1ac8e0abb678e040385747740ba4f72d8f791a6dee52e699d1f553ee",
+   "pages": 1,
+   "path": "demo/files/oriel/06_PV_conseil_2026-06-18.pdf"
+  },
+  {
+   "key": "dr-bp",
+   "filename": "07_Business_plan_2026-2029.xlsx",
+   "title": "Business plan 2026-2029",
+   "category": "finance",
+   "inbox": false,
+   "period": null,
+   "sha256": "0e638e6827398571916455a8c943dbdcc4712f287e40ae81003cc7517b2c741e",
+   "pages": 2,
+   "path": "demo/files/oriel/07_Business_plan_2026-2029.xlsx"
+  },
+  {
+   "key": "dr-captable",
+   "filename": "08_Table_de_capitalisation.xlsx",
+   "title": "Table de capitalisation au 30 septembre 2026",
+   "category": "juridique",
+   "inbox": false,
+   "period": null,
+   "sha256": "68c3fcdbf0ac37edcbaeb5e35a767fc94a1eae0372dc5734e414a42dd6511044",
+   "pages": 1,
+   "path": "demo/files/oriel/08_Table_de_capitalisation.xlsx"
+  },
+  {
+   "key": "dr-contrat",
+   "filename": "09_Contrat_type_SaaS.docx",
+   "title": "Contrat type d'abonnement à la plateforme",
+   "category": "juridique",
+   "inbox": false,
+   "period": null,
+   "sha256": "7cf4a87ba0230d34c88ac0329c630e0a3151f33471fc8dc426a62e7f07799fd8",
+   "pages": 1,
+   "path": "demo/files/oriel/09_Contrat_type_SaaS.docx"
+  },
+  {
+   "key": "dr-produit",
+   "filename": "10_Presentation_produit.pptx",
+   "title": "Présentation produit",
+   "category": "produit",
+   "inbox": false,
+   "period": null,
+   "sha256": "d471858fbf56473b8a5de0a0f1fce07a541d3522e3e5a8ca7f7e7e9c6f703372",
+   "pages": 3,
+   "path": "demo/files/oriel/10_Presentation_produit.pptx"
+  },
+  {
+   "key": "rep-2025t4",
+   "filename": "Reporting_investisseurs_T4_2025.pdf",
+   "title": "Reporting investisseurs — T4 2025",
+   "category": "reporting",
+   "inbox": false,
+   "period": "2025-T4",
+   "sha256": "a70b264b4e2d15b02209d57b1ee2258eca9e28158f978c492990e611097a2075",
+   "pages": 1,
+   "path": "demo/files/oriel/Reporting_investisseurs_T4_2025.pdf"
+  },
+  {
+   "key": "rep-2026t1",
+   "filename": "Reporting_investisseurs_T1_2026.xlsx",
+   "title": "Reporting investisseurs — T1 2026",
+   "category": "reporting",
+   "inbox": false,
+   "period": "2026-T1",
+   "sha256": "e67203232cab19b5c2b31a968eb14a9b8911e3bce9bc5e3f7e128ae3bd4cfd0d",
+   "pages": 1,
+   "path": "demo/files/oriel/Reporting_investisseurs_T1_2026.xlsx"
+  },
+  {
+   "key": "rep-2026t2",
+   "filename": "Reporting_investisseurs_T2_2026.xlsx",
+   "title": "Reporting investisseurs — T2 2026",
+   "category": "reporting",
+   "inbox": false,
+   "period": "2026-T2",
+   "sha256": "7b12659c3fb6d68342a4632eed3b43305a856ad0c731ad54bea57ba878a458ff",
+   "pages": 1,
+   "path": "demo/files/oriel/Reporting_investisseurs_T2_2026.xlsx"
+  },
+  {
+   "key": "rep-2026t3",
+   "filename": "Reporting_investisseurs_T3_2026.xlsx",
+   "title": "Reporting investisseurs — T3 2026",
+   "category": "reporting",
+   "inbox": true,
+   "period": "2026-T3",
+   "sha256": "74ab93e79e650a5fc64c9691f59e58516a6dab9e591a09f80ce763a9e4726ca6",
+   "pages": 1,
+   "path": "demo/inbox/oriel/Reporting_investisseurs_T3_2026.xlsx"
+  },
+  {
+   "key": "dr-revue",
+   "filename": "11_Revue_independante_credits_2026-10.pdf",
+   "title": "Revue indépendante du portefeuille de crédits carbone",
+   "category": "impact",
+   "inbox": true,
+   "period": null,
+   "sha256": "8c8f70ecd9d896c531cd6bd614de932671c3c1be53cfec31d90c8675f4bdf00d",
+   "pages": 1,
+   "path": "demo/inbox/oriel/11_Revue_independante_credits_2026-10.pdf"
+  }
+ ],
+ "variants": [
+  {
+   "id": "v1",
+   "label": "Deck seul",
+   "requires": [
+    "deck"
+   ],
+   "change": null,
+   "screening": {
+    "company_name": "Oriel Carbon",
+    "theme": "environnement",
+    "one_liner": "Plateforme SaaS de mesure carbone et place de marché de crédits pour les ETI européennes.",
+    "fiche": [
+     {
+      "key": "problem",
+      "value": "Les ETI soumises à la CSRD doivent mesurer et réduire leurs émissions sans équipe ni outil dédiés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "Une ETI de 800 salariés n'a ni expert carbone ni outil",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "solution",
+      "value": "Une plateforme en trois modules : mesure du bilan carbone, plan de réduction, achat de crédits carbone.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 3,
+        "quote": "Contribution : place de marché de crédits carbone certifiés, intégrée à la plateforme.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "thesis",
+      "value": "La CSRD rend le bilan carbone obligatoire. Oriel parie qu'une ETI achètera mesure, réduction et contribution chez un seul fournisseur.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "La directive CSRD impose un reporting carbone à près de 50 000 entreprises en Europe.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "market",
+      "value": "9 Md€ en Europe en 2030 : 3,8 Md€ de logiciels de comptabilité carbone, 5,2 Md€ de contribution volontaire.",
+      "detail": "Estimations de la société, sans étude nommée.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Logiciels de comptabilité carbone : 3,8 Md€ en 2030, croissance annuelle de 27 %.",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "moat",
+      "value": "Bilan automatisé à partir des données comptables et d'achats. Aucune barrière technique décrite.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 3,
+        "quote": "Mesure : bilan carbone automatisé à partir des données comptables et d'achats.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "edge",
+      "value": "Seul acteur de son tableau concurrentiel à couvrir mesure, réduction et contribution.",
+      "detail": "Comparaison établie par la société.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 10,
+        "quote": "Une avance produit face à des concurrents fragmentés",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "business_model",
+      "value": "Abonnement annuel facturé d'avance et commission sur les crédits achetés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 6,
+        "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "customers",
+      "value": "340 clients annoncés, dont 12 groupes du SBF 120.",
+      "detail": "Le deck ne distingue pas clients payants et comptes gratuits.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "340 clients, dont 12 groupes du SBF 120.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "arr",
+      "value": "18,2 M€",
+      "detail": "À fin septembre 2026. Définition de l'ARR non précisée dans le deck.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "growth",
+      "value": "+92 % sur 12 mois",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "Croissance de l'ARR sur 12 mois",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "gross_margin",
+      "value": "78 %",
+      "detail": "Périmètre non précisé.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 6,
+        "quote": "Marge brute",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "nrr",
+      "value": "128 %",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "Rétention nette (NRR)",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "burn",
+      "value": "",
+      "detail": "Non communiqué dans le deck.",
+      "sources": []
+     },
+     {
+      "key": "runway",
+      "value": "20 mois",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "Runway avant la levée",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "headcount",
+      "value": "96 collaborateurs",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Une équipe complète, 96 collaborateurs",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "team",
+      "value": "Clémence Aubrac (présidente), Yanis Morel (directeur technique), Hugo Lestrade (directeur des opérations).",
+      "detail": "Le deck évoque une direction financière sans nommer son responsable.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Clémence Aubrac, présidente et cofondatrice",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Une direction financière structurée pour accompagner l'hypercroissance.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "funding_history",
+      "value": "Amorçage de 2,5 M€ en 2020 ; Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "amorçage de 2,5 M€ en 2020, Série A de 12 M€ en 2022 menée par Altiplano Capital",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "stage",
+      "value": "Série B de 30 M€, pré-money de 120 M€.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "geography",
+      "value": "France ; expansion visée en Allemagne et au Benelux.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "45 % expansion Allemagne et Benelux",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "impact_claim",
+      "value": "2,4 Mt de CO2e « évitées » depuis 2020, 100 % de crédits certifiés.",
+      "detail": "Aucune méthode de calcul dans le deck.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 8,
+        "quote": "CO2e évitées depuis 2020",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 8,
+        "quote": "Crédits certifiés",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "red_flags": [
+     {
+      "id": "impact-declaratif",
+      "severity": "majeur",
+      "category": "impact_declaratif",
+      "title": "Impact déclaratif, non mesuré",
+      "detail": "Le deck annonce 2,4 Mt de CO2e « évitées » sans méthode de calcul, sans périmètre et sans vérificateur. Le chiffre est rapporté aux émissions de 260 000 Français, ce qui ne dit rien de sa construction.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 8,
+        "quote": "Notre impact équivaut aux émissions annuelles de 260 000 Français.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "arr-non-defini",
+      "severity": "majeur",
+      "category": "metrique_manquante",
+      "title": "ARR non défini alors que le modèle mêle abonnement et commission",
+      "detail": "Le modèle comporte une part transactionnelle (commission sur crédits). Le deck ne dit pas si elle entre dans l'ARR de 18,2 M€.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 6,
+        "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "burn-absent",
+      "severity": "mineur",
+      "category": "metrique_manquante",
+      "title": "Burn et trésorerie absents",
+      "detail": "Le deck donne un runway de 20 mois sans donner ni la trésorerie ni le burn mensuel.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "Runway avant la levée",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "marche-source",
+      "severity": "mineur",
+      "category": "marche",
+      "title": "Taille de marché estimée par la société",
+      "detail": "Les 9 Md€ de marché reposent sur des estimations internes, sans étude citée.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "rank": 1,
+      "question": "Comment est construit l'ARR de 18,2 M€ : quelle part vient des abonnements, quelle part des crédits carbone ?",
+      "why": "Tranche la question du revenu réellement récurrent, donc du multiple payé.",
+      "topic": "finance"
+     },
+     {
+      "rank": 2,
+      "question": "Comment sont calculées les 2,4 Mt de CO2e « évitées » et qui les a vérifiées ?",
+      "why": "Détermine si l'impact annoncé est défendable.",
+      "topic": "impact"
+     },
+     {
+      "rank": 3,
+      "question": "Quelle est la marge brute par ligne de revenu (abonnement, commission) ?",
+      "why": "Une marge de 78 % sur une activité de négoce de crédits serait atypique.",
+      "topic": "finance"
+     },
+     {
+      "rank": 4,
+      "question": "Sur les 340 clients, combien paient un abonnement aujourd'hui ?",
+      "why": "Mesure la base installée réelle et le contrat moyen.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 5,
+      "question": "Quelle est la trésorerie au 30 septembre 2026 et le burn mensuel du dernier trimestre ?",
+      "why": "Permet de recalculer le runway annoncé de 20 mois.",
+      "topic": "finance"
+     },
+     {
+      "rank": 6,
+      "question": "Quel est le poids du premier client et des cinq premiers dans le revenu ?",
+      "why": "Le deck affirme l'absence de concentration sans la chiffrer.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 7,
+      "question": "Comment calculez-vous le NRR de 128 % : inclut-il le volume de crédits ?",
+      "why": "Un NRR porté par du transactionnel ne prédit pas le revenu futur.",
+      "topic": "finance"
+     },
+     {
+      "rank": 8,
+      "question": "Qui dirige la finance aujourd'hui ?",
+      "why": "Le deck parle d'une direction financière sans nommer personne.",
+      "topic": "equipe"
+     },
+     {
+      "rank": 9,
+      "question": "Quel effet attendez-vous de l'interdiction européenne des allégations de neutralité carbone sur la place de marché ?",
+      "why": "Le troisième module en dépend directement.",
+      "topic": "juridique"
+     },
+     {
+      "rank": 10,
+      "question": "Combien de clients ont effectivement réduit leurs émissions depuis qu'ils utilisent la plateforme ?",
+      "why": "C'est la seule mesure d'impact attribuable au logiciel.",
+      "topic": "impact"
+     }
+    ],
+    "brief": {
+     "sectors": [
+      "Climat et environnement",
+      "Logiciel B2B"
+     ],
+     "stage": "Série B",
+     "as_of": {
+      "period": "2026-09",
+      "what": "Chiffres du deck arrêtés à fin septembre 2026"
+     },
+     "key_figures": [
+      {
+       "label": "Revenu",
+       "value": "9,7 M€",
+       "detail": "Revenus 2025 selon le deck, non recoupés",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 4,
+         "quote": "Revenus 2025 : 9,7 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Tour en cours",
+       "value": "30 M€",
+       "detail": "Série B, pré-money de 120 M€",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 13,
+         "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Chiffre clé",
+       "value": "18,2 M€",
+       "detail": "ARR à fin septembre 2026, définition non précisée",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 4,
+         "quote": "ARR à fin septembre 2026",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Fondateurs",
+       "value": "2",
+       "detail": "Clémence Aubrac, Yanis Morel",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "Clémence Aubrac, présidente et cofondatrice",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      }
+     ],
+     "founders": [
+      {
+       "name": "Clémence Aubrac",
+       "role": "Présidente et cofondatrice",
+       "background": "Dix ans de conseil en stratégie climat, cofonde Oriel en 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "dix ans de conseil en stratégie climat",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Clémence Aubrac — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-aubrac",
+         "date": "2026-09-12",
+         "excerpt": "Elle a cofondé Oriel Carbon en 2019."
+        }
+       ]
+      },
+      {
+       "name": "Yanis Morel",
+       "role": "Directeur technique et cofondateur",
+       "background": "Dirige l'équipe data d'un énergéticien européen de 2014 à 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "ancien directeur data d'un énergéticien européen",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Yanis Morel — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-morel",
+         "date": "2026-09-12",
+         "excerpt": "Yanis Morel a dirigé l'équipe data d'un énergéticien européen de 2014 à 2019."
+        }
+       ]
+      }
+     ],
+     "model": {
+      "summary": "Oriel vend aux ETI soumises à la CSRD un abonnement annuel à une plateforme de mesure et de réduction, et prend une commission sur les crédits carbone achetés par ces mêmes clients.",
+      "segments": [
+       {
+        "buyer": "ETI et groupes soumis à la CSRD",
+        "offer": "Abonnement annuel à la plateforme, facturé d'avance.",
+        "note": "Contrat annuel moyen de 54 k€ selon le deck, non recoupé.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Abonnement annuel à la plateforme, facturé d'avance.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "buyer": "Les mêmes clients, acheteurs de crédits",
+        "offer": "Commission sur les crédits carbone achetés via la place de marché.",
+        "note": "Taux de commission absent du deck.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "traction": {
+      "summary": "Le deck annonce 18,2 M€ d'ARR et 340 clients, sans distinguer abonnements et crédits.",
+      "figures": [
+       {
+        "label": "ARR affiché",
+        "value": "18,2 M€",
+        "detail": "Fin septembre 2026, déclaré",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 4,
+          "quote": "ARR à fin septembre 2026",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "label": "Clients",
+        "value": "340",
+        "detail": "Dont 12 groupes du SBF 120, déclaré",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 4,
+          "quote": "340 clients, dont 12 groupes du SBF 120.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "equity": {
+      "figures": [
+       {
+        "label": "Tour recherché",
+        "value": "30 M€",
+        "detail": "Série B, clôture visée au premier trimestre 2027",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Clôture visée : premier trimestre 2027.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ],
+      "rounds": [
+       {
+        "date": "2022",
+        "round": "Série A",
+        "amount": "12 M€",
+        "investors": "Altiplano Capital, chef de file",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "date": "2020",
+        "round": "Amorçage",
+        "amount": "2,5 M€",
+        "investors": "Non précisé",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "amorçage de 2,5 M€ en 2020",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "competitors": {
+      "items": [
+       {
+        "name": "Carbometrik",
+        "website": "carbometrik.example",
+        "offer": "Bilan carbone automatisé des ETI à partir des données comptables, reporting CSRD.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Carbometrik — plateforme de comptabilité carbone",
+          "publisher": "carbometrik.example (site fictif)",
+          "url": "/sources/oriel/concurrent-carbometrik",
+          "date": "2026-10-02",
+          "excerpt": "Carbometrik automatise le bilan carbone des entreprises de taille intermédiaire à partir de leurs données comptables."
+         }
+        ]
+       },
+       {
+        "name": "Sobrio",
+        "website": "sobrio.example",
+        "offer": "Plans de réduction des émissions des ETI industrielles, site par site.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio accompagne les ETI industrielles dans leurs plans de réduction des émissions, site par site."
+         }
+        ]
+       }
+      ],
+      "note": "Le deck présente des catégories de concurrents, pas des sociétés nommées."
+     },
+     "market": {
+      "segment": "Logiciels de comptabilité carbone vendus aux ETI européennes",
+      "size": "1,1 Md€ en 2026",
+      "growth": "+24 % par an jusqu'en 2030",
+      "scope": "Entreprises de 250 à 5 000 salariés, hors conseil et hors crédits carbone. Les 9 Md€ du deck ajoutent la contribution volontaire.",
+      "method": "Étude sectorielle fondée sur un sondage de 600 entreprises et les revenus publiés de 14 éditeurs : une estimation, pas des ventes observées.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ],
+      "external": [
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "Le marché européen des logiciels de comptabilité carbone vendus aux entreprises de 250 à 5 000 salariés est estimé à 1,1 Md€ en 2026."
+       },
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "La croissance annuelle attendue est de 24 % jusqu'en 2030."
+       }
+      ]
+     },
+     "capital": {
+      "trend": "inconnue",
+      "summary": "Plusieurs éditeurs du segment ont levé en 2026. Les sources ne permettent pas de mesurer l'évolution du capital investi dans la comptabilité carbone.",
+      "window": {
+       "title": "Fenêtre de financement ouverte, concurrents financés",
+       "text": "Le capital reste accessible aux éditeurs qui montrent une base de clients large ; deux concurrents directs d'Oriel ont levé cette année."
+      },
+      "rounds": [
+       {
+        "company": "Vertigo Carbon",
+        "amount": "40 M€",
+        "round": "Série C",
+        "place": "Allemagne",
+        "date": "mars 2026",
+        "investors": "Nordlicht Ventures",
+        "sources": [],
+        "external": [
+         {
+          "title": "Vertigo Carbon lève 40 M€",
+          "publisher": "La Lettre du Carbone (presse fictive)",
+          "url": "/sources/oriel/levee-vertigo",
+          "date": "2026-03-03",
+          "excerpt": "annonce une série C de 40 M€ menée par Nordlicht Ventures"
+         }
+        ]
+       },
+       {
+        "company": "Sobrio",
+        "amount": "18 M€",
+        "round": "Série B",
+        "place": "France",
+        "date": "mai 2026",
+        "investors": "Non communiqués",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio a annoncé une levée de 18 M€ en série B en mai 2026."
+         }
+        ]
+       },
+       {
+        "company": "Scopia",
+        "amount": "6 M€",
+        "round": "Seed",
+        "place": "Pays-Bas",
+        "date": "juillet 2026",
+        "investors": "Canal Partners",
+        "sources": [],
+        "external": [
+         {
+          "title": "Scopia boucle un tour d'amorçage de 6 M€",
+          "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+          "url": "/sources/oriel/levee-scopia",
+          "date": "2026-07-08",
+          "excerpt": "a levé 6 M€ en seed auprès de Canal Partners"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   "memo": {
+    "sections": [
+     {
+      "key": "risks",
+      "blocks": [
+       {
+        "text": "Définition de l'ARR à confirmer : le modèle comporte une commission sur crédits dont le poids dans les 18,2 M€ n'est pas précisé.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 4,
+          "quote": "ARR à fin septembre 2026",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Impact non démontré : 2,4 Mt « évitées » sans méthode ni vérification.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 8,
+          "quote": "CO2e évitées depuis 2020",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Mitigation : conditionner la poursuite à l'ouverture de la data room (KPI par ligne de revenu, note méthodologique d'impact).",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "summary",
+      "blocks": [
+       {
+        "text": "Oriel Carbon vend aux ETI une plateforme de mesure carbone et une place de marché de crédits. Le deck affiche 18,2 M€ d'ARR, en hausse de 92 % sur un an, et recherche 30 M€ en Série B sur 120 M€ de pré-money.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 4,
+          "quote": "Croissance de l'ARR sur 12 mois",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "À ce stade, seul le deck est disponible. Ce brouillon ne peut pas fonder une décision : les sections chiffrées reprennent des données non recoupées.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "open_questions",
+      "blocks": [
+       {
+        "text": "Composition de l'ARR par ligne de revenu.",
+        "bullet": true,
+        "sources": []
+       },
+       {
+        "text": "Méthode et vérification de l'indicateur d'impact.",
+        "bullet": true,
+        "sources": []
+       },
+       {
+        "text": "Trésorerie et burn à date.",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "v2",
+   "label": "Deck et data room",
+   "requires": [
+    "deck",
+    "dr-kpi",
+    "dr-comptes",
+    "dr-clients",
+    "dr-impact",
+    "dr-pv"
+   ],
+   "change": {
+    "headline": "parce que l'ARR réellement récurrent est de 11,6 M€ et non de 18,2 M€, et que l'indicateur d'impact est le cumul des crédits vendus.",
+    "reasons": [
+     {
+      "field": "Business model prouvé",
+      "reason": "L'« ARR » du deck additionne 11,6 M€ d'abonnements et 6,6 M€ de volume de crédits annualisé. La croissance des abonnements est de 40 %, pas de 92 %.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé)",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "field": "Impact-native",
+      "reason": "Les « tonnes évitées » sont le nombre de crédits vendus. Aucune réduction réalisée par les clients n'est mesurée.",
+      "sources": [
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "correspond au cumul des crédits carbone vendus via la place de marché depuis 2020",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "field": "Stade et ticket",
+      "reason": "Rapportée à l'ARR récurrent, la valorisation demandée passe de 6,6 à 10,3 fois l'ARR.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "ARR abonnements SaaS (fin de période)",
+        "kind": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "screening": {
+    "company_name": "Oriel Carbon",
+    "theme": "environnement",
+    "one_liner": "Plateforme SaaS de mesure carbone et place de marché de crédits pour les ETI européennes.",
+    "fiche": [
+     {
+      "key": "problem",
+      "value": "Les ETI soumises à la CSRD doivent mesurer et réduire leurs émissions sans équipe ni outil dédiés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "Une ETI de 800 salariés n'a ni expert carbone ni outil",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "solution",
+      "value": "Une plateforme en trois modules : mesure du bilan carbone, plan de réduction, achat de crédits carbone.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 3,
+        "quote": "Contribution : place de marché de crédits carbone certifiés, intégrée à la plateforme.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "thesis",
+      "value": "La CSRD rend le bilan carbone obligatoire. Oriel parie qu'une ETI achètera mesure, réduction et contribution chez un seul fournisseur.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "La directive CSRD impose un reporting carbone à près de 50 000 entreprises en Europe.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "market",
+      "value": "9 Md€ en Europe en 2030 : 3,8 Md€ de logiciels de comptabilité carbone, 5,2 Md€ de contribution volontaire.",
+      "detail": "Estimations de la société, sans étude nommée.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Logiciels de comptabilité carbone : 3,8 Md€ en 2030, croissance annuelle de 27 %.",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "moat",
+      "value": "Import comptable et facteurs d'émission standards. Aucune barrière technique documentée.",
+      "detail": "La data room ne mentionne ni brevet ni donnée propriétaire.",
+      "sources": [
+       {
+        "docKey": "dr-produit",
+        "page": 1,
+        "quote": "Module Mesure : import comptable, facteurs d'émission, bilan scopes 1, 2 et 3.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "edge",
+      "value": "L'offre « trois en un » tient sur deux modules : Mesure (100 % des clients payants) et Contribution (77 %). Réduction : 22 %.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-produit",
+        "page": 2,
+        "quote": "Réduction | 47 | 22 %",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-produit",
+        "page": 2,
+        "quote": "Contribution | 163 | 77 %",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "business_model",
+      "value": "Abonnement annuel facturé d'avance et commission sur les crédits achetés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 6,
+        "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "customers",
+      "value": "212 clients payants sur 340 comptes ; le premier pèse 19 % de l'ARR.",
+      "detail": "128 comptes sont gratuits. 3 clients payants appartiennent à un groupe du SBF 120, contre 12 annoncés.",
+      "sources": [
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Clients payants (abonnement actif) | 212",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Part du premier client dans l'ARR SaaS (%) | 19",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Clients appartenant à un groupe du SBF 120 | 3",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "arr",
+      "value": "11,6 M€ d'abonnements (18,2 M€ affichés dans le deck)",
+      "detail": "Le deck ajoute 6,6 M€ de volume de crédits annualisé, dont seule la commission de 12 % est un revenu.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Volume de crédits annualisé (trimestre x 4) | 1 200 000 | 3 600 000 | 4 800 000 | 5 800 000 | 6 600 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "growth",
+      "value": "+40 % sur 12 mois pour les abonnements (+92 % affichés)",
+      "detail": "De 8,3 M€ à 11,6 M€ entre T3 2025 et T3 2026.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "gross_margin",
+      "value": "79 % sur les abonnements ; 55 % sur le périmètre affiché dans le deck",
+      "detail": "La commission sur crédits est de 12 % du volume.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Marge brute SaaS (%) | 79",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Taux de commission moyen sur crédits (%) | 12",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "nrr",
+      "value": "104 % sur les abonnements (128 % affichés)",
+      "detail": "Le chiffre du deck inclut le volume de crédits. Rétention brute : 89 %.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette y compris volume de crédits (%) | 119 | 131 | 133 | 130 | 128",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "burn",
+      "value": "610 k€ par mois au T3 2026",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 3,
+        "quote": "Burn mensuel moyen du trimestre | 480 000 | 530 000 | 570 000 | 580 000 | 610 000",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "runway",
+      "value": "10 mois (20 mois affichés)",
+      "detail": "6,1 M€ de trésorerie pour 610 k€ de burn mensuel. Les 20 mois supposent le tirage d'une dette conditionnée à la levée.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 3,
+        "quote": "Trésorerie disponible en fin de période | 12 900 000 | 11 300 000 | 9 600 000 | 7 900 000 | 6 100 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "headcount",
+      "value": "96 collaborateurs",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Une équipe complète, 96 collaborateurs",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "team",
+      "value": "Clémence Aubrac (présidente), Yanis Morel (directeur technique), Hugo Lestrade (directeur des opérations). Pas de directeur financier depuis le 30 juin 2026.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "Son remplacement n'est pas engagé à ce stade ; la présidente assure l'intérim.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "funding_history",
+      "value": "Amorçage de 2,5 M€ en 2020 ; Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "amorçage de 2,5 M€ en 2020, Série A de 12 M€ en 2022 menée par Altiplano Capital",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "stage",
+      "value": "Série B de 30 M€, pré-money de 120 M€.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "geography",
+      "value": "France ; expansion visée en Allemagne et au Benelux.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "45 % expansion Allemagne et Benelux",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "impact_claim",
+      "value": "Les 2,4 Mt « évitées » sont le cumul des crédits vendus ; 61 % viennent de projets de déforestation évitée.",
+      "detail": "Aucune vérification indépendante.",
+      "sources": [
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "correspond au cumul des crédits carbone vendus via la place de marché depuis 2020",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "Déforestation évitée (standard Canopée) | 61 %",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "red_flags": [
+     {
+      "id": "arr-gonfle",
+      "severity": "critique",
+      "category": "incoherence_chiffres",
+      "title": "ARR : 18,2 M€ dans le deck, 11,6 M€ dans l'export de KPI",
+      "detail": "L'indicateur du deck additionne l'ARR des abonnements (11,6 M€) et le volume brut de crédits du trimestre multiplié par quatre (6,6 M€). Les comptes 2025 précisent que ce volume n'est pas un chiffre d'affaires : seule la commission de 12 % l'est.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé) | 9 500 000 | 12 700 000 | 14 700 000 | 16 600 000 | 18 200 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-comptes",
+        "page": 1,
+        "quote": "Ce montant ne constitue pas un chiffre d'affaires de la société.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "impact-volume",
+      "severity": "critique",
+      "category": "impact_declaratif",
+      "title": "Les « tonnes évitées » sont des crédits vendus",
+      "detail": "La note méthodologique compte un crédit vendu pour une tonne évitée, sans analyse d'additionnalité et sans vérification par un tiers. 61 % des crédits viennent de projets de déforestation évitée.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 8,
+        "quote": "CO2e évitées depuis 2020",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "correspond au cumul des crédits carbone vendus via la place de marché depuis 2020",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "Les indicateurs d'impact n'ont pas fait l'objet d'une vérification par un tiers indépendant.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "nrr-perimetre",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "NRR : 128 % dans le deck, 104 % sur les abonnements",
+      "detail": "Le NRR de 128 % inclut le volume de crédits. Sur les seuls abonnements, la rétention nette est de 104 % et la rétention brute de 89 %.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "Rétention nette (NRR)",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "revenu-brut",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "Revenus 2025 : 9,7 M€ dans le deck, 8,2 M€ dans les comptes",
+      "detail": "Le deck présente le volume brut de crédits comme un revenu. Les comptes annuels retiennent un chiffre d'affaires net de 8 248 k€.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "Revenus 2025 : 9,7 M€.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-comptes",
+        "page": 1,
+        "quote": "Chiffre d'affaires net | 8 248 | 5 651",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "runway",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "Runway : 20 mois dans le deck, 10 mois selon le conseil",
+      "detail": "La trésorerie est de 6,1 M€ pour un burn de 610 k€ par mois. Les 20 mois supposent le tirage d'une dette de 6 M€ conditionnée à la réalisation de la Série B.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "Runway avant la levée",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-comptes",
+        "page": 1,
+        "quote": "Son tirage est conditionné à la réalisation d'une augmentation de capital d'au moins 20 millions d'euros.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "clients",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "Clients : 340 annoncés, 212 payants ; concentration non signalée",
+      "detail": "128 comptes sont gratuits. Le premier client représente 19 % de l'ARR et les cinq premiers 41 %, alors que le deck affirme qu'aucun client ne pèse significativement. 3 clients payants appartiennent à un groupe du SBF 120, contre 12 annoncés.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 7,
+        "quote": "Aucun client ne représente une part significative du revenu.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Comptes gratuits (essai ou offre découverte) | 128",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Part des cinq premiers clients dans l'ARR SaaS (%) | 41",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "cfo",
+      "severity": "majeur",
+      "category": "gouvernance",
+      "title": "Pas de directeur financier depuis juin 2026",
+      "detail": "Le deck évoque une direction financière structurée. Le procès-verbal du conseil acte le départ de la directrice financière au 30 juin 2026, sans remplacement engagé.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Une direction financière structurée pour accompagner l'hypercroissance.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "Le conseil prend acte du départ de Mme Inès Carval, directrice financière, effectif au 30 juin 2026.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "reglementaire",
+      "severity": "majeur",
+      "category": "juridique",
+      "title": "Demande d'information d'une autorité sur les allégations de neutralité",
+      "detail": "Le conseil a été informé d'une demande d'information reçue le 2 juin 2026. Le business plan indique que 70 % du volume de crédits est lié à des allégations de neutralité.",
+      "sources": [
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "d'une demande d'information de l'autorité de contrôle de la consommation portant sur les allégations de neutralité carbone",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-bp",
+        "page": 2,
+        "quote": "Part du volume de crédits liée à des allégations de neutralité (%) | 70",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "rank": 1,
+      "question": "Pourquoi présenter comme ARR un volume de crédits dont vos propres comptes disent qu'il n'est pas un chiffre d'affaires ?",
+      "why": "Teste la sincérité de la présentation et la maîtrise des métriques par la présidente.",
+      "topic": "finance"
+     },
+     {
+      "rank": 2,
+      "question": "Quelle part du volume de crédits 2027 restera vendable après l'interdiction des allégations de neutralité fondées sur la compensation ?",
+      "why": "70 % du volume y est lié selon le business plan.",
+      "topic": "juridique"
+     },
+     {
+      "rank": 3,
+      "question": "Où en est la demande d'information reçue le 2 juin 2026 et quels clients sont visés ?",
+      "why": "Mesure le risque de sanction et de réputation.",
+      "topic": "juridique"
+     },
+     {
+      "rank": 4,
+      "question": "Pourquoi la rétention brute des abonnements baisse-t-elle de 91 % à 89 % en un an ?",
+      "why": "Signale un problème de valeur perçue du module de mesure.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 5,
+      "question": "Quel est le plan si Groupe Marelec (19 % de l'ARR, échéance mars 2027) ne renouvelle pas ?",
+      "why": "Un seul contrat représente un cinquième du revenu récurrent.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 6,
+      "question": "Qui remplace la directrice financière, et quand ?",
+      "why": "Aucune Série B ne se clôt sans direction financière.",
+      "topic": "equipe"
+     },
+     {
+      "rank": 7,
+      "question": "Quelles réductions d'émissions pouvez-vous démontrer chez les 47 clients qui ont un plan de réduction ?",
+      "why": "C'est la seule base possible d'un indicateur d'impact attribuable.",
+      "topic": "impact"
+     },
+     {
+      "rank": 8,
+      "question": "Quelle exposition avez-vous aux crédits de déforestation évitée du standard Canopée, projet par projet ?",
+      "why": "61 % des crédits vendus en dépendent.",
+      "topic": "impact"
+     },
+     {
+      "rank": 9,
+      "question": "Avec dix mois de trésorerie, quel est le plan sans Série B au premier trimestre 2027 ?",
+      "why": "Évalue le rapport de force dans la négociation et le risque de pont.",
+      "topic": "finance"
+     },
+     {
+      "rank": 10,
+      "question": "Seriez-vous prêts à lever sur la base de l'ARR des abonnements, soit 11,6 M€ ?",
+      "why": "Fixe la base de valorisation acceptable.",
+      "topic": "finance"
+     }
+    ],
+    "brief": {
+     "sectors": [
+      "Climat et environnement",
+      "Logiciel B2B"
+     ],
+     "stage": "Série B",
+     "as_of": {
+      "period": "2026-09",
+      "what": "Export KPI arrêté au T3 2026"
+     },
+     "key_figures": [
+      {
+       "label": "Revenu",
+       "value": "8,2 M€",
+       "detail": "Chiffre d'affaires net 2025 déposé ; 9,7 M€ dans le deck",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 4,
+         "quote": "Revenus 2025 : 9,7 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Comptes annuels 2025 déposés — Oriel Carbon SAS",
+         "publisher": "Registre du commerce (source fictive)",
+         "url": "/sources/oriel/greffe-2025",
+         "date": "2026-05-14",
+         "excerpt": "Chiffre d'affaires net : 8 248 milliers d'euros."
+        }
+       ]
+      },
+      {
+       "label": "Tour en cours",
+       "value": "30 M€",
+       "detail": "Série B, pré-money de 120 M€",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 13,
+         "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Chiffre clé",
+       "value": "11,6 M€",
+       "detail": "ARR des abonnements au T3 2026 ; 18,2 M€ affichés",
+       "sources": [
+        {
+         "docKey": "dr-kpi",
+         "page": 1,
+         "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Fondateurs",
+       "value": "2",
+       "detail": "Clémence Aubrac, Yanis Morel",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "Clémence Aubrac, présidente et cofondatrice",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      }
+     ],
+     "founders": [
+      {
+       "name": "Clémence Aubrac",
+       "role": "Présidente et cofondatrice",
+       "background": "Dix ans de conseil en stratégie climat, cofonde Oriel en 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "dix ans de conseil en stratégie climat",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Clémence Aubrac — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-aubrac",
+         "date": "2026-09-12",
+         "excerpt": "Elle a cofondé Oriel Carbon en 2019."
+        }
+       ]
+      },
+      {
+       "name": "Yanis Morel",
+       "role": "Directeur technique et cofondateur",
+       "background": "Dirige l'équipe data d'un énergéticien européen de 2014 à 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "ancien directeur data d'un énergéticien européen",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Yanis Morel — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-morel",
+         "date": "2026-09-12",
+         "excerpt": "Yanis Morel a dirigé l'équipe data d'un énergéticien européen de 2014 à 2019."
+        }
+       ]
+      }
+     ],
+     "model": {
+      "summary": "Oriel vend aux ETI soumises à la CSRD un abonnement annuel à une plateforme de mesure et de réduction, et prend une commission sur les crédits carbone achetés par ces mêmes clients.",
+      "segments": [
+       {
+        "buyer": "ETI et groupes soumis à la CSRD",
+        "offer": "Abonnement annuel à la plateforme, facturé d'avance.",
+        "note": "Contrat annuel moyen de 54 k€ selon le deck, non recoupé.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Abonnement annuel à la plateforme, facturé d'avance.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "buyer": "Les mêmes clients, acheteurs de crédits",
+        "offer": "Commission sur les crédits carbone achetés via la place de marché.",
+        "note": "Taux de commission absent du deck.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "traction": {
+      "summary": "Les abonnements passent de 8,3 M€ à 11,6 M€ d'ARR en un an ; 212 clients paient sur 340 comptes et le premier pèse 19 % de l'ARR.",
+      "figures": [
+       {
+        "label": "ARR des abonnements",
+        "value": "11,6 M€",
+        "detail": "T3 2026, export KPI",
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "label": "Clients payants",
+        "value": "212",
+        "detail": "Sur 340 comptes",
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "Clients payants (abonnement actif) | 212",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "label": "Rétention nette",
+        "value": "104 %",
+        "detail": "Abonnements, 12 mois glissants ; 128 % affichés",
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 2,
+          "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "equity": {
+      "figures": [
+       {
+        "label": "Tour recherché",
+        "value": "30 M€",
+        "detail": "Série B, clôture visée au premier trimestre 2027",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Clôture visée : premier trimestre 2027.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ],
+      "rounds": [
+       {
+        "date": "2022",
+        "round": "Série A",
+        "amount": "12 M€",
+        "investors": "Altiplano Capital, chef de file",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "date": "2020",
+        "round": "Amorçage",
+        "amount": "2,5 M€",
+        "investors": "Non précisé",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "amorçage de 2,5 M€ en 2020",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "competitors": {
+      "items": [
+       {
+        "name": "Carbometrik",
+        "website": "carbometrik.example",
+        "offer": "Bilan carbone automatisé des ETI à partir des données comptables, reporting CSRD.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Carbometrik — plateforme de comptabilité carbone",
+          "publisher": "carbometrik.example (site fictif)",
+          "url": "/sources/oriel/concurrent-carbometrik",
+          "date": "2026-10-02",
+          "excerpt": "Carbometrik automatise le bilan carbone des entreprises de taille intermédiaire à partir de leurs données comptables."
+         }
+        ]
+       },
+       {
+        "name": "Sobrio",
+        "website": "sobrio.example",
+        "offer": "Plans de réduction des émissions des ETI industrielles, site par site.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio accompagne les ETI industrielles dans leurs plans de réduction des émissions, site par site."
+         }
+        ]
+       }
+      ],
+      "note": "Le deck présente des catégories de concurrents, pas des sociétés nommées."
+     },
+     "market": {
+      "segment": "Logiciels de comptabilité carbone vendus aux ETI européennes",
+      "size": "1,1 Md€ en 2026",
+      "growth": "+24 % par an jusqu'en 2030",
+      "scope": "Entreprises de 250 à 5 000 salariés, hors conseil et hors crédits carbone. Les 9 Md€ du deck ajoutent la contribution volontaire.",
+      "method": "Étude sectorielle fondée sur un sondage de 600 entreprises et les revenus publiés de 14 éditeurs : une estimation, pas des ventes observées.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ],
+      "external": [
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "Le marché européen des logiciels de comptabilité carbone vendus aux entreprises de 250 à 5 000 salariés est estimé à 1,1 Md€ en 2026."
+       },
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "La croissance annuelle attendue est de 24 % jusqu'en 2030."
+       }
+      ]
+     },
+     "capital": {
+      "trend": "inconnue",
+      "summary": "Plusieurs éditeurs du segment ont levé en 2026. Les sources ne permettent pas de mesurer l'évolution du capital investi dans la comptabilité carbone.",
+      "window": {
+       "title": "Fenêtre de financement ouverte, concurrents financés",
+       "text": "Le capital reste accessible aux éditeurs qui montrent une base de clients large ; deux concurrents directs d'Oriel ont levé cette année."
+      },
+      "rounds": [
+       {
+        "company": "Vertigo Carbon",
+        "amount": "40 M€",
+        "round": "Série C",
+        "place": "Allemagne",
+        "date": "mars 2026",
+        "investors": "Nordlicht Ventures",
+        "sources": [],
+        "external": [
+         {
+          "title": "Vertigo Carbon lève 40 M€",
+          "publisher": "La Lettre du Carbone (presse fictive)",
+          "url": "/sources/oriel/levee-vertigo",
+          "date": "2026-03-03",
+          "excerpt": "annonce une série C de 40 M€ menée par Nordlicht Ventures"
+         }
+        ]
+       },
+       {
+        "company": "Sobrio",
+        "amount": "18 M€",
+        "round": "Série B",
+        "place": "France",
+        "date": "mai 2026",
+        "investors": "Non communiqués",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio a annoncé une levée de 18 M€ en série B en mai 2026."
+         }
+        ]
+       },
+       {
+        "company": "Scopia",
+        "amount": "6 M€",
+        "round": "Seed",
+        "place": "Pays-Bas",
+        "date": "juillet 2026",
+        "investors": "Canal Partners",
+        "sources": [],
+        "external": [
+         {
+          "title": "Scopia boucle un tour d'amorçage de 6 M€",
+          "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+          "url": "/sources/oriel/levee-scopia",
+          "date": "2026-07-08",
+          "excerpt": "a levé 6 M€ en seed auprès de Canal Partners"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   "memo": {
+    "sections": [
+     {
+      "key": "risks",
+      "blocks": [
+       {
+        "text": "ARR surévalué de 57 %. Le deck affiche 18,2 M€ ; l'ARR des abonnements est de 11,6 M€. L'écart est un volume de crédits annualisé qui n'est pas un revenu de la société.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé) | 9 500 000 | 12 700 000 | 14 700 000 | 16 600 000 | 18 200 000",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-comptes",
+          "page": 1,
+          "quote": "Ce montant ne constitue pas un chiffre d'affaires de la société.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Impact non défendable en l'état. Les 2,4 Mt « évitées » sont des crédits vendus, à 61 % issus de projets de déforestation évitée, sans additionnalité vérifiée ni audit.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-impact",
+          "page": 1,
+          "quote": "Déforestation évitée (standard Canopée) | 61 %",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-impact",
+          "page": 1,
+          "quote": "Les indicateurs d'impact n'ont pas fait l'objet d'une vérification par un tiers indépendant.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Risque réglementaire sur la place de marché. 70 % du volume de crédits soutient des allégations de neutralité désormais interdites ; une autorité a ouvert une demande d'information en juin 2026.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-bp",
+          "page": 2,
+          "quote": "Part du volume de crédits liée à des allégations de neutralité (%) | 70",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "d'une demande d'information de l'autorité de contrôle de la consommation portant sur les allégations de neutralité carbone",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Trésorerie courte et gouvernance financière vacante. Dix mois de visibilité, pas de directeur financier depuis le 30 juin 2026.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "Son remplacement n'est pas engagé à ce stade ; la présidente assure l'intérim.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Concentration client. Groupe Marelec pèse 19 % de l'ARR et son contrat arrive à échéance le 31 mars 2027.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 2,
+          "quote": "Groupe Marelec | 2 204 000 | Payant | 2027-03-31",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Mitigations possibles : valoriser sur l'ARR des abonnements ; conditionner l'investissement au recrutement d'un directeur financier, à un audit des crédits et à un indicateur d'impact fondé sur les réductions mesurées chez les clients.",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "summary",
+      "blocks": [
+       {
+        "text": "Oriel Carbon vend aux ETI une plateforme de mesure carbone par abonnement et une place de marché de crédits. La société recherche 30 M€ sur 120 M€ de pré-money.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "L'activité logicielle est réelle : 11,6 M€ d'ARR d'abonnements, +40 % sur un an, 79 % de marge brute, 212 clients payants. Elle est de qualité moyenne : rétention nette de 104 %, rétention brute de 89 %.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-kpi",
+          "page": 2,
+          "quote": "Rétention brute abonnements SaaS, 12 mois glissants (%) | 91 | 90 | 90 | 89 | 89",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "Clients payants (abonnement actif) | 212",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Le deck présente un dossier différent : 18,2 M€ d'ARR, +92 %, NRR de 128 %, 20 mois de runway, 2,4 Mt de CO2e évitées. Chacun de ces chiffres est contredit par la data room.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 4,
+          "quote": "ARR à fin septembre 2026",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "Runway avant la levée",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Recommandation du brouillon : ne pas présenter au comité en l'état. Le dossier ne satisfait ni le critère de business model prouvé ni celui d'impact-native.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "thesis",
+      "blocks": [
+       {
+        "text": "La thèse d'origine tenait en une phrase : la CSRD crée une demande obligatoire de mesure carbone chez les ETI, et Oriel la capte avec un logiciel à forte marge.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 2,
+          "quote": "La directive CSRD impose un reporting carbone à près de 50 000 entreprises en Europe.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Ce qui en reste après la data room : un éditeur de mesure carbone de 11,6 M€ d'ARR, dont la croissance ralentit (ARR en retrait de 6 % sur le budget au T2 2026) et dont le relais de croissance, la place de marché, est exposé à un changement de réglementation.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "L'ARR des abonnements atteint 10,8 M€, en retrait de 6 % par rapport au budget.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "market",
+      "blocks": [
+       {
+        "text": "Le deck chiffre le marché à 9 Md€ en 2030, dont 3,8 Md€ pour les logiciels de comptabilité carbone. Ces montants sont des estimations de la société, sans étude citée.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Logiciels de comptabilité carbone : 3,8 Md€ en 2030, croissance annuelle de 27 %.",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Le segment de la contribution (5,2 Md€ selon le deck) est celui que la directive (UE) 2024/825 fragilise.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Marché volontaire de la contribution carbone en Europe : 5,2 Md€ en 2030.",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "directive (UE) 2024/825, applicable à compter du 27 septembre 2026",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "competition",
+      "blocks": [
+       {
+        "text": "Le deck positionne Oriel comme seul acteur couvrant mesure, réduction et contribution. L'usage réel est plus étroit : 100 % des clients payants utilisent la mesure, 22 % la réduction.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-produit",
+          "page": 2,
+          "quote": "Mesure | 212 | 100 %",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-produit",
+          "page": 2,
+          "quote": "Réduction | 47 | 22 %",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "La data room ne contient ni analyse concurrentielle ni données de gains et pertes face aux éditeurs de comptabilité carbone. Comparables de valorisation : non documentés, à construire.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "traction",
+      "blocks": [
+       {
+        "text": "ARR des abonnements : 8,3 M€ au T3 2025, 11,6 M€ au T3 2026, soit +40 %. La hausse trimestrielle passe de 0,9 M€ à 0,8 M€ entre le T2 et le T3 2026.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "24 clients payants perdus sur douze mois glissants, contre 14 un an plus tôt.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 2,
+          "quote": "Clients payants perdus sur 12 mois glissants | 14 | 17 | 19 | 22 | 24",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Le contrat type est résiliable à tout moment avec trois mois de préavis : l'ARR est moins engagé qu'un contrat annuel ferme.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-contrat",
+          "page": 1,
+          "quote": "Chaque partie peut résilier le contrat à tout moment moyennant un préavis de trois mois, sans indemnité.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "unit_economics",
+      "blocks": [
+       {
+        "text": "Marge brute de 79 % sur les abonnements. Commission de 12 % sur le volume de crédits : au T3 2026, 198 k€ de commission pour 1,65 M€ de volume.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Marge brute SaaS (%) | 79",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Commission nette sur crédits du trimestre | 36 000 | 108 000 | 144 000 | 174 000 | 198 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Contrat moyen recalculé : 11,6 M€ pour 212 clients payants, soit 55 k€, cohérent avec les 54 k€ du deck.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "ARR abonnements SaaS total (euros) | 11 600 000",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Contrat annuel moyen",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Burn de 610 k€ par mois au T3 2026, en hausse chaque trimestre depuis un an. Le coût d'acquisition et son retour (14 mois selon le deck) ne sont pas documentés en data room.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 3,
+          "quote": "Burn mensuel moyen du trimestre | 480 000 | 530 000 | 570 000 | 580 000 | 610 000",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "team",
+      "blocks": [
+       {
+        "text": "Deux cofondateurs détiennent 50 % du capital : Clémence Aubrac (28,5 %) et Yanis Morel (21,5 %).",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-captable",
+          "page": 1,
+          "quote": "Clémence Aubrac | 2 850 000 | 28,5",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-captable",
+          "page": 1,
+          "quote": "Yanis Morel | 2 150 000 | 21,5",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "La directrice financière a quitté la société le 30 juin 2026. Son remplacement n'est pas engagé, alors que le deck décrit une direction financière structurée.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "Le conseil prend acte du départ de Mme Inès Carval, directrice financière, effectif au 30 juin 2026.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "terms",
+      "blocks": [
+       {
+        "text": "Demande de la société : 30 M€ sur 120 M€ de pré-money, soit 10,3 fois l'ARR des abonnements.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "ARR abonnements SaaS total (euros) | 11 600 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Si le dossier devait être poursuivi : valorisation assise sur l'ARR des abonnements, recrutement d'un directeur financier en condition suspensive, audit indépendant des crédits, engagement sur un indicateur d'impact vérifié.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "open_questions",
+      "blocks": [
+       {
+        "text": "Statut de certification des projets de déforestation évitée à date.",
+        "bullet": true,
+        "sources": []
+       },
+       {
+        "text": "Issue de la demande d'information reçue le 2 juin 2026.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "réception, le 2 juin 2026, d'une demande d'information",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Renouvellement de Groupe Marelec en mars 2027.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 2,
+          "quote": "Groupe Marelec | 2 204 000 | Payant | 2027-03-31",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Coût d'acquisition client et cycle de vente : non documentés.",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "v3",
+   "label": "Avec la revue indépendante des crédits",
+   "requires": [
+    "deck",
+    "dr-kpi",
+    "dr-comptes",
+    "dr-clients",
+    "dr-impact",
+    "dr-pv",
+    "dr-revue"
+   ],
+   "change": {
+    "headline": "parce qu'une revue indépendante établit que 38 % des crédits vendus en 2025 viennent de projets dont la certification est suspendue.",
+    "reasons": [
+     {
+      "field": "Impact-native",
+      "reason": "38 % des crédits 2025 proviennent de deux projets suspendus le 12 mars 2026 ; les clients n'ont pas été informés.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "38 % des crédits vendus en 2025 proviennent de deux projets de déforestation évitée dont la certification a été suspendue",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "field": "Business model prouvé",
+      "reason": "Le cabinet anticipe une contraction du volume de la place de marché dès 2027 et chiffre à 630 k€ un coût de remplacement non provisionné.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "Nous estimons le coût de remplacement à 630 milliers d'euros.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "field": "Nouveau red flag",
+      "reason": "La revue indépendante confirme le point d'attention sur la qualité des crédits vendus.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "Oriel n'a pas informé les clients concernés de cette suspension à la date de notre revue.",
+        "kind": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "screening": {
+    "company_name": "Oriel Carbon",
+    "theme": "environnement",
+    "one_liner": "Plateforme SaaS de mesure carbone et place de marché de crédits pour les ETI européennes.",
+    "fiche": [
+     {
+      "key": "problem",
+      "value": "Les ETI soumises à la CSRD doivent mesurer et réduire leurs émissions sans équipe ni outil dédiés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "Une ETI de 800 salariés n'a ni expert carbone ni outil",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "solution",
+      "value": "Une plateforme en trois modules : mesure du bilan carbone, plan de réduction, achat de crédits carbone.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 3,
+        "quote": "Contribution : place de marché de crédits carbone certifiés, intégrée à la plateforme.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "thesis",
+      "value": "La CSRD rend le bilan carbone obligatoire. Oriel parie qu'une ETI achètera mesure, réduction et contribution chez un seul fournisseur.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 2,
+        "quote": "La directive CSRD impose un reporting carbone à près de 50 000 entreprises en Europe.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "market",
+      "value": "9 Md€ en Europe en 2030 : 3,8 Md€ de logiciels de comptabilité carbone, 5,2 Md€ de contribution volontaire.",
+      "detail": "Estimations de la société, sans étude nommée.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Logiciels de comptabilité carbone : 3,8 Md€ en 2030, croissance annuelle de 27 %.",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "moat",
+      "value": "Import comptable et facteurs d'émission standards. Aucune barrière technique documentée.",
+      "detail": "La data room ne mentionne ni brevet ni donnée propriétaire.",
+      "sources": [
+       {
+        "docKey": "dr-produit",
+        "page": 1,
+        "quote": "Module Mesure : import comptable, facteurs d'émission, bilan scopes 1, 2 et 3.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "edge",
+      "value": "L'offre « trois en un » tient sur deux modules : Mesure (100 % des clients payants) et Contribution (77 %). Réduction : 22 %.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-produit",
+        "page": 2,
+        "quote": "Réduction | 47 | 22 %",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-produit",
+        "page": 2,
+        "quote": "Contribution | 163 | 77 %",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "business_model",
+      "value": "Abonnement annuel facturé d'avance et commission sur les crédits achetés.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 6,
+        "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "customers",
+      "value": "212 clients payants sur 340 comptes ; le premier pèse 19 % de l'ARR.",
+      "detail": "128 comptes sont gratuits. 3 clients payants appartiennent à un groupe du SBF 120, contre 12 annoncés.",
+      "sources": [
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Clients payants (abonnement actif) | 212",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Part du premier client dans l'ARR SaaS (%) | 19",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Clients appartenant à un groupe du SBF 120 | 3",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "arr",
+      "value": "11,6 M€ d'abonnements (18,2 M€ affichés dans le deck)",
+      "detail": "Le deck ajoute 6,6 M€ de volume de crédits annualisé, dont seule la commission de 12 % est un revenu.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Volume de crédits annualisé (trimestre x 4) | 1 200 000 | 3 600 000 | 4 800 000 | 5 800 000 | 6 600 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "growth",
+      "value": "+40 % sur 12 mois pour les abonnements (+92 % affichés)",
+      "detail": "De 8,3 M€ à 11,6 M€ entre T3 2025 et T3 2026.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "gross_margin",
+      "value": "79 % sur les abonnements ; 55 % sur le périmètre affiché dans le deck",
+      "detail": "La commission sur crédits est de 12 % du volume.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Marge brute SaaS (%) | 79",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Taux de commission moyen sur crédits (%) | 12",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "nrr",
+      "value": "104 % sur les abonnements (128 % affichés)",
+      "detail": "Le chiffre du deck inclut le volume de crédits. Rétention brute : 89 %.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette y compris volume de crédits (%) | 119 | 131 | 133 | 130 | 128",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "burn",
+      "value": "610 k€ par mois au T3 2026",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 3,
+        "quote": "Burn mensuel moyen du trimestre | 480 000 | 530 000 | 570 000 | 580 000 | 610 000",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "runway",
+      "value": "10 mois (20 mois affichés)",
+      "detail": "6,1 M€ de trésorerie pour 610 k€ de burn mensuel. Les 20 mois supposent le tirage d'une dette conditionnée à la levée.",
+      "sources": [
+       {
+        "docKey": "dr-kpi",
+        "page": 3,
+        "quote": "Trésorerie disponible en fin de période | 12 900 000 | 11 300 000 | 9 600 000 | 7 900 000 | 6 100 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "headcount",
+      "value": "96 collaborateurs",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 11,
+        "quote": "Une équipe complète, 96 collaborateurs",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "team",
+      "value": "Clémence Aubrac (présidente), Yanis Morel (directeur technique), Hugo Lestrade (directeur des opérations). Pas de directeur financier depuis le 30 juin 2026.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "Son remplacement n'est pas engagé à ce stade ; la présidente assure l'intérim.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "funding_history",
+      "value": "Amorçage de 2,5 M€ en 2020 ; Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "amorçage de 2,5 M€ en 2020, Série A de 12 M€ en 2022 menée par Altiplano Capital",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "stage",
+      "value": "Série B de 30 M€, pré-money de 120 M€.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "geography",
+      "value": "France ; expansion visée en Allemagne et au Benelux.",
+      "detail": "",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 13,
+        "quote": "45 % expansion Allemagne et Benelux",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "key": "impact_claim",
+      "value": "Indicateur non recevable : 38 % des crédits 2025 issus de projets dont la certification est suspendue.",
+      "detail": "Conclusion du cabinet Hélianthe Audit, 21 octobre 2026.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "L'indicateur de tonnes évitées communiqué par la société ne peut pas être présenté comme une mesure d'impact",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "38 % des crédits vendus en 2025 proviennent de deux projets de déforestation évitée dont la certification a été suspendue",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "red_flags": [
+     {
+      "id": "credits-suspendus",
+      "severity": "critique",
+      "category": "impact_declaratif",
+      "title": "38 % des crédits 2025 issus de projets à la certification suspendue",
+      "detail": "Deux projets de déforestation évitée ont été suspendus le 12 mars 2026. Oriel n'a pas informé les clients concernés. Le deck affirme toujours 100 % de crédits certifiés.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "38 % des crédits vendus en 2025 proviennent de deux projets de déforestation évitée dont la certification a été suspendue",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "Oriel n'a pas informé les clients concernés de cette suspension à la date de notre revue.",
+        "kind": "text"
+       },
+       {
+        "docKey": "deck",
+        "page": 8,
+        "quote": "Crédits certifiés",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "passif",
+      "severity": "critique",
+      "category": "juridique",
+      "title": "Passif de 630 k€ non provisionné",
+      "detail": "Le cabinet estime à 630 k€ le coût de remplacement des crédits. Les comptes 2025 ne comportent aucune provision à ce titre.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "Nous estimons le coût de remplacement à 630 milliers d'euros.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-comptes",
+        "page": 2,
+        "quote": "La société n'a constitué aucune provision au titre du remplacement éventuel de crédits carbone",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "arr-gonfle",
+      "severity": "critique",
+      "category": "incoherence_chiffres",
+      "title": "ARR : 18,2 M€ dans le deck, 11,6 M€ dans l'export de KPI",
+      "detail": "L'indicateur du deck additionne l'ARR des abonnements (11,6 M€) et le volume brut de crédits du trimestre multiplié par quatre (6,6 M€). Les comptes 2025 précisent que ce volume n'est pas un chiffre d'affaires.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "ARR à fin septembre 2026",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 1,
+        "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé) | 9 500 000 | 12 700 000 | 14 700 000 | 16 600 000 | 18 200 000",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-comptes",
+        "page": 1,
+        "quote": "Ce montant ne constitue pas un chiffre d'affaires de la société.",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "impact-volume",
+      "severity": "critique",
+      "category": "impact_declaratif",
+      "title": "Les « tonnes évitées » sont des crédits vendus",
+      "detail": "Constat confirmé par la revue indépendante : l'indicateur ne repose ni sur une démonstration d'additionnalité ni sur une vérification.",
+      "sources": [
+       {
+        "docKey": "dr-impact",
+        "page": 1,
+        "quote": "correspond au cumul des crédits carbone vendus via la place de marché depuis 2020",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "il ne repose ni sur une démonstration d'additionnalité ni sur une vérification indépendante",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "reglementaire",
+      "severity": "critique",
+      "category": "juridique",
+      "title": "70 % du volume de crédits adossé à des allégations interdites",
+      "detail": "Le cabinet anticipe une contraction du volume dès 2027. Une autorité de contrôle a adressé une demande d'information en juin 2026.",
+      "sources": [
+       {
+        "docKey": "dr-revue",
+        "page": 1,
+        "quote": "Environ 70 % du volume de crédits est acheté pour soutenir une allégation de neutralité carbone.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "d'une demande d'information de l'autorité de contrôle de la consommation portant sur les allégations de neutralité carbone",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "nrr-perimetre",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "NRR : 128 % dans le deck, 104 % sur les abonnements",
+      "detail": "Le NRR de 128 % inclut le volume de crédits. Sur les seuls abonnements, la rétention nette est de 104 % et la rétention brute de 89 %.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 4,
+        "quote": "Rétention nette (NRR)",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-kpi",
+        "page": 2,
+        "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "runway",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "Runway : 20 mois dans le deck, 10 mois selon le conseil",
+      "detail": "Trésorerie de 6,1 M€ pour un burn de 610 k€ par mois. Les 20 mois supposent une dette conditionnée à la Série B.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 12,
+        "quote": "Runway avant la levée",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "clients",
+      "severity": "majeur",
+      "category": "incoherence_chiffres",
+      "title": "Clients : 340 annoncés, 212 payants ; concentration non signalée",
+      "detail": "Le premier client représente 19 % de l'ARR et les cinq premiers 41 %.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 7,
+        "quote": "Aucun client ne représente une part significative du revenu.",
+        "kind": "text"
+       },
+       {
+        "docKey": "dr-clients",
+        "page": 1,
+        "quote": "Part des cinq premiers clients dans l'ARR SaaS (%) | 41",
+        "kind": "text"
+       }
+      ]
+     },
+     {
+      "id": "cfo",
+      "severity": "majeur",
+      "category": "gouvernance",
+      "title": "Pas de directeur financier depuis juin 2026",
+      "detail": "Départ acté par le conseil, sans remplacement engagé.",
+      "sources": [
+       {
+        "docKey": "dr-pv",
+        "page": 1,
+        "quote": "Le conseil prend acte du départ de Mme Inès Carval, directrice financière, effectif au 30 juin 2026.",
+        "kind": "text"
+       }
+      ]
+     }
+    ],
+    "questions": [
+     {
+      "rank": 1,
+      "question": "Pourquoi présenter comme ARR un volume de crédits dont vos propres comptes disent qu'il n'est pas un chiffre d'affaires ?",
+      "why": "Teste la sincérité de la présentation et la maîtrise des métriques par la présidente.",
+      "topic": "finance"
+     },
+     {
+      "rank": 2,
+      "question": "Quelle part du volume de crédits 2027 restera vendable après l'interdiction des allégations de neutralité fondées sur la compensation ?",
+      "why": "70 % du volume y est lié selon le business plan.",
+      "topic": "juridique"
+     },
+     {
+      "rank": 3,
+      "question": "Où en est la demande d'information reçue le 2 juin 2026 et quels clients sont visés ?",
+      "why": "Mesure le risque de sanction et de réputation.",
+      "topic": "juridique"
+     },
+     {
+      "rank": 4,
+      "question": "Pourquoi la rétention brute des abonnements baisse-t-elle de 91 % à 89 % en un an ?",
+      "why": "Signale un problème de valeur perçue du module de mesure.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 5,
+      "question": "Quel est le plan si Groupe Marelec (19 % de l'ARR, échéance mars 2027) ne renouvelle pas ?",
+      "why": "Un seul contrat représente un cinquième du revenu récurrent.",
+      "topic": "commercial"
+     },
+     {
+      "rank": 6,
+      "question": "Qui remplace la directrice financière, et quand ?",
+      "why": "Aucune Série B ne se clôt sans direction financière.",
+      "topic": "equipe"
+     },
+     {
+      "rank": 7,
+      "question": "Quelles réductions d'émissions pouvez-vous démontrer chez les 47 clients qui ont un plan de réduction ?",
+      "why": "C'est la seule base possible d'un indicateur d'impact attribuable.",
+      "topic": "impact"
+     },
+     {
+      "rank": 8,
+      "question": "Quelle exposition avez-vous aux crédits de déforestation évitée du standard Canopée, projet par projet ?",
+      "why": "61 % des crédits vendus en dépendent.",
+      "topic": "impact"
+     },
+     {
+      "rank": 9,
+      "question": "Avec dix mois de trésorerie, quel est le plan sans Série B au premier trimestre 2027 ?",
+      "why": "Évalue le rapport de force dans la négociation et le risque de pont.",
+      "topic": "finance"
+     },
+     {
+      "rank": 10,
+      "question": "Seriez-vous prêts à lever sur la base de l'ARR des abonnements, soit 11,6 M€ ?",
+      "why": "Fixe la base de valorisation acceptable.",
+      "topic": "finance"
+     }
+    ],
+    "brief": {
+     "sectors": [
+      "Climat et environnement",
+      "Logiciel B2B"
+     ],
+     "stage": "Série B",
+     "as_of": {
+      "period": "2026-10",
+      "what": "Revue indépendante des crédits d'octobre 2026"
+     },
+     "key_figures": [
+      {
+       "label": "Revenu",
+       "value": "8,2 M€",
+       "detail": "Chiffre d'affaires net 2025 déposé ; 9,7 M€ dans le deck",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 4,
+         "quote": "Revenus 2025 : 9,7 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Comptes annuels 2025 déposés — Oriel Carbon SAS",
+         "publisher": "Registre du commerce (source fictive)",
+         "url": "/sources/oriel/greffe-2025",
+         "date": "2026-05-14",
+         "excerpt": "Chiffre d'affaires net : 8 248 milliers d'euros."
+        }
+       ]
+      },
+      {
+       "label": "Tour en cours",
+       "value": "30 M€",
+       "detail": "Série B, pré-money de 120 M€",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 13,
+         "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Chiffre clé",
+       "value": "11,6 M€",
+       "detail": "ARR des abonnements au T3 2026 ; 18,2 M€ affichés",
+       "sources": [
+        {
+         "docKey": "dr-kpi",
+         "page": 1,
+         "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      },
+      {
+       "label": "Fondateurs",
+       "value": "2",
+       "detail": "Clémence Aubrac, Yanis Morel",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "Clémence Aubrac, présidente et cofondatrice",
+         "kind": "text"
+        }
+       ],
+       "external": []
+      }
+     ],
+     "founders": [
+      {
+       "name": "Clémence Aubrac",
+       "role": "Présidente et cofondatrice",
+       "background": "Dix ans de conseil en stratégie climat, cofonde Oriel en 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "dix ans de conseil en stratégie climat",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Clémence Aubrac — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-aubrac",
+         "date": "2026-09-12",
+         "excerpt": "Elle a cofondé Oriel Carbon en 2019."
+        }
+       ]
+      },
+      {
+       "name": "Yanis Morel",
+       "role": "Directeur technique et cofondateur",
+       "background": "Dirige l'équipe data d'un énergéticien européen de 2014 à 2019.",
+       "sources": [
+        {
+         "docKey": "deck",
+         "page": 11,
+         "quote": "ancien directeur data d'un énergéticien européen",
+         "kind": "text"
+        }
+       ],
+       "external": [
+        {
+         "title": "Yanis Morel — profil",
+         "publisher": "Annuaire des dirigeants (source fictive)",
+         "url": "/sources/oriel/dirigeant-morel",
+         "date": "2026-09-12",
+         "excerpt": "Yanis Morel a dirigé l'équipe data d'un énergéticien européen de 2014 à 2019."
+        }
+       ]
+      }
+     ],
+     "model": {
+      "summary": "Oriel vend aux ETI soumises à la CSRD un abonnement annuel à une plateforme de mesure et de réduction, et prend une commission sur les crédits carbone achetés par ces mêmes clients.",
+      "segments": [
+       {
+        "buyer": "ETI et groupes soumis à la CSRD",
+        "offer": "Abonnement annuel à la plateforme, facturé d'avance.",
+        "note": "Contrat annuel moyen de 54 k€ selon le deck, non recoupé.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Abonnement annuel à la plateforme, facturé d'avance.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "buyer": "Les mêmes clients, acheteurs de crédits",
+        "offer": "Commission sur les crédits carbone achetés via la place de marché.",
+        "note": "Taux de commission absent du deck.",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Commission sur les crédits carbone achetés via la place de marché.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "traction": {
+      "summary": "Les abonnements passent de 8,3 M€ à 11,6 M€ d'ARR en un an ; 212 clients paient sur 340 comptes et le premier pèse 19 % de l'ARR.",
+      "figures": [
+       {
+        "label": "ARR des abonnements",
+        "value": "11,6 M€",
+        "detail": "T3 2026, export KPI",
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "label": "Clients payants",
+        "value": "212",
+        "detail": "Sur 340 comptes",
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "Clients payants (abonnement actif) | 212",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "label": "Rétention nette",
+        "value": "104 %",
+        "detail": "Abonnements, 12 mois glissants ; 128 % affichés",
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 2,
+          "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "equity": {
+      "figures": [
+       {
+        "label": "Tour recherché",
+        "value": "30 M€",
+        "detail": "Série B, clôture visée au premier trimestre 2027",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Clôture visée : premier trimestre 2027.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ],
+      "rounds": [
+       {
+        "date": "2022",
+        "round": "Série A",
+        "amount": "12 M€",
+        "investors": "Altiplano Capital, chef de file",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "Série A de 12 M€ en 2022 menée par Altiplano Capital.",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       },
+       {
+        "date": "2020",
+        "round": "Amorçage",
+        "amount": "2,5 M€",
+        "investors": "Non précisé",
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 12,
+          "quote": "amorçage de 2,5 M€ en 2020",
+          "kind": "text"
+         }
+        ],
+        "external": []
+       }
+      ]
+     },
+     "competitors": {
+      "items": [
+       {
+        "name": "Carbometrik",
+        "website": "carbometrik.example",
+        "offer": "Bilan carbone automatisé des ETI à partir des données comptables, reporting CSRD.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Carbometrik — plateforme de comptabilité carbone",
+          "publisher": "carbometrik.example (site fictif)",
+          "url": "/sources/oriel/concurrent-carbometrik",
+          "date": "2026-10-02",
+          "excerpt": "Carbometrik automatise le bilan carbone des entreprises de taille intermédiaire à partir de leurs données comptables."
+         }
+        ]
+       },
+       {
+        "name": "Sobrio",
+        "website": "sobrio.example",
+        "offer": "Plans de réduction des émissions des ETI industrielles, site par site.",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio accompagne les ETI industrielles dans leurs plans de réduction des émissions, site par site."
+         }
+        ]
+       }
+      ],
+      "note": "Le deck présente des catégories de concurrents, pas des sociétés nommées."
+     },
+     "market": {
+      "segment": "Logiciels de comptabilité carbone vendus aux ETI européennes",
+      "size": "1,1 Md€ en 2026",
+      "growth": "+24 % par an jusqu'en 2030",
+      "scope": "Entreprises de 250 à 5 000 salariés, hors conseil et hors crédits carbone. Les 9 Md€ du deck ajoutent la contribution volontaire.",
+      "method": "Étude sectorielle fondée sur un sondage de 600 entreprises et les revenus publiés de 14 éditeurs : une estimation, pas des ventes observées.",
+      "sources": [
+       {
+        "docKey": "deck",
+        "page": 9,
+        "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+        "kind": "text"
+       }
+      ],
+      "external": [
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "Le marché européen des logiciels de comptabilité carbone vendus aux entreprises de 250 à 5 000 salariés est estimé à 1,1 Md€ en 2026."
+       },
+       {
+        "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+        "publisher": "Cabinet Horizon Études (source fictive)",
+        "url": "/sources/oriel/etude-marche",
+        "date": "2026-04-15",
+        "excerpt": "La croissance annuelle attendue est de 24 % jusqu'en 2030."
+       }
+      ]
+     },
+     "capital": {
+      "trend": "inconnue",
+      "summary": "Plusieurs éditeurs du segment ont levé en 2026. Les sources ne permettent pas de mesurer l'évolution du capital investi dans la comptabilité carbone.",
+      "window": {
+       "title": "Fenêtre de financement ouverte, concurrents financés",
+       "text": "Le capital reste accessible aux éditeurs qui montrent une base de clients large ; deux concurrents directs d'Oriel ont levé cette année."
+      },
+      "rounds": [
+       {
+        "company": "Vertigo Carbon",
+        "amount": "40 M€",
+        "round": "Série C",
+        "place": "Allemagne",
+        "date": "mars 2026",
+        "investors": "Nordlicht Ventures",
+        "sources": [],
+        "external": [
+         {
+          "title": "Vertigo Carbon lève 40 M€",
+          "publisher": "La Lettre du Carbone (presse fictive)",
+          "url": "/sources/oriel/levee-vertigo",
+          "date": "2026-03-03",
+          "excerpt": "annonce une série C de 40 M€ menée par Nordlicht Ventures"
+         }
+        ]
+       },
+       {
+        "company": "Sobrio",
+        "amount": "18 M€",
+        "round": "Série B",
+        "place": "France",
+        "date": "mai 2026",
+        "investors": "Non communiqués",
+        "sources": [],
+        "external": [
+         {
+          "title": "Sobrio — trajectoires de réduction",
+          "publisher": "sobrio.example (site fictif)",
+          "url": "/sources/oriel/concurrent-sobrio",
+          "date": "2026-06-04",
+          "excerpt": "Sobrio a annoncé une levée de 18 M€ en série B en mai 2026."
+         }
+        ]
+       },
+       {
+        "company": "Scopia",
+        "amount": "6 M€",
+        "round": "Seed",
+        "place": "Pays-Bas",
+        "date": "juillet 2026",
+        "investors": "Canal Partners",
+        "sources": [],
+        "external": [
+         {
+          "title": "Scopia boucle un tour d'amorçage de 6 M€",
+          "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+          "url": "/sources/oriel/levee-scopia",
+          "date": "2026-07-08",
+          "excerpt": "a levé 6 M€ en seed auprès de Canal Partners"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   },
+   "memo": {
+    "sections": [
+     {
+      "key": "risks",
+      "blocks": [
+       {
+        "text": "Crédits suspendus. 38 % des crédits vendus en 2025 viennent de deux projets dont la certification est suspendue depuis le 12 mars 2026. Les clients ne sont pas informés ; le coût de remplacement, estimé à 630 k€, n'est pas provisionné.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-revue",
+          "page": 1,
+          "quote": "38 % des crédits vendus en 2025 proviennent de deux projets de déforestation évitée dont la certification a été suspendue",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-revue",
+          "page": 1,
+          "quote": "Nous estimons le coût de remplacement à 630 milliers d'euros.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "ARR surévalué de 57 %. Le deck affiche 18,2 M€ ; l'ARR des abonnements est de 11,6 M€.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé) | 9 500 000 | 12 700 000 | 14 700 000 | 16 600 000 | 18 200 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Place de marché menacée. 70 % du volume soutient des allégations de neutralité interdites depuis le 27 septembre 2026 ; le cabinet anticipe une contraction dès 2027.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-revue",
+          "page": 1,
+          "quote": "présente un risque élevé de contraction du volume dès 2027",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Impact non recevable, selon un tiers indépendant.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-revue",
+          "page": 1,
+          "quote": "L'indicateur de tonnes évitées communiqué par la société ne peut pas être présenté comme une mesure d'impact",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Trésorerie de dix mois et absence de directeur financier.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Mitigation : aucune ne rend le dossier présentable en l'état. Une reprise supposerait la cession ou l'arrêt de la place de marché et une valorisation sur le seul logiciel.",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "summary",
+      "blocks": [
+       {
+        "text": "Recommandation du brouillon : écarter. Le premier critère d'abandon posé avant la revue est rempli : 38 % des crédits vendus en 2025 proviennent de projets à la certification suspendue.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-revue",
+          "page": 1,
+          "quote": "38 % des crédits vendus en 2025 proviennent de deux projets de déforestation évitée dont la certification a été suspendue",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "L'activité logicielle reste réelle (11,6 M€ d'ARR d'abonnements, +40 %, 212 clients payants), mais elle ne justifie ni le prix demandé ni la qualification d'impact.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "Clients payants (abonnement actif) | 212",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "thesis",
+      "blocks": [
+       {
+        "text": "La thèse d'origine tenait en une phrase : la CSRD crée une demande obligatoire de mesure carbone chez les ETI, et Oriel la capte avec un logiciel à forte marge.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 2,
+          "quote": "La directive CSRD impose un reporting carbone à près de 50 000 entreprises en Europe.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Ce qui en reste après la data room : un éditeur de mesure carbone de 11,6 M€ d'ARR, dont la croissance ralentit (ARR en retrait de 6 % sur le budget au T2 2026) et dont le relais de croissance, la place de marché, est exposé à un changement de réglementation.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "L'ARR des abonnements atteint 10,8 M€, en retrait de 6 % par rapport au budget.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "market",
+      "blocks": [
+       {
+        "text": "Le deck chiffre le marché à 9 Md€ en 2030, dont 3,8 Md€ pour les logiciels de comptabilité carbone. Ces montants sont des estimations de la société, sans étude citée.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Logiciels de comptabilité carbone : 3,8 Md€ en 2030, croissance annuelle de 27 %.",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Source : estimations Oriel à partir d'études sectorielles.",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Le segment de la contribution (5,2 Md€ selon le deck) est celui que la directive (UE) 2024/825 fragilise.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 9,
+          "quote": "Marché volontaire de la contribution carbone en Europe : 5,2 Md€ en 2030.",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "directive (UE) 2024/825, applicable à compter du 27 septembre 2026",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "competition",
+      "blocks": [
+       {
+        "text": "Le deck positionne Oriel comme seul acteur couvrant mesure, réduction et contribution. L'usage réel est plus étroit : 100 % des clients payants utilisent la mesure, 22 % la réduction.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-produit",
+          "page": 2,
+          "quote": "Mesure | 212 | 100 %",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-produit",
+          "page": 2,
+          "quote": "Réduction | 47 | 22 %",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "La data room ne contient ni analyse concurrentielle ni données de gains et pertes face aux éditeurs de comptabilité carbone. Comparables de valorisation : non documentés, à construire.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "traction",
+      "blocks": [
+       {
+        "text": "ARR des abonnements : 8,3 M€ au T3 2025, 11,6 M€ au T3 2026, soit +40 %. La hausse trimestrielle passe de 0,9 M€ à 0,8 M€ entre le T2 et le T3 2026.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "24 clients payants perdus sur douze mois glissants, contre 14 un an plus tôt.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 2,
+          "quote": "Clients payants perdus sur 12 mois glissants | 14 | 17 | 19 | 22 | 24",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Le contrat type est résiliable à tout moment avec trois mois de préavis : l'ARR est moins engagé qu'un contrat annuel ferme.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-contrat",
+          "page": 1,
+          "quote": "Chaque partie peut résilier le contrat à tout moment moyennant un préavis de trois mois, sans indemnité.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "unit_economics",
+      "blocks": [
+       {
+        "text": "Marge brute de 79 % sur les abonnements. Commission de 12 % sur le volume de crédits : au T3 2026, 198 k€ de commission pour 1,65 M€ de volume.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Marge brute SaaS (%) | 79",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-kpi",
+          "page": 1,
+          "quote": "Commission nette sur crédits du trimestre | 36 000 | 108 000 | 144 000 | 174 000 | 198 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Contrat moyen recalculé : 11,6 M€ pour 212 clients payants, soit 55 k€, cohérent avec les 54 k€ du deck.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "ARR abonnements SaaS total (euros) | 11 600 000",
+          "kind": "text"
+         },
+         {
+          "docKey": "deck",
+          "page": 6,
+          "quote": "Contrat annuel moyen",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Burn de 610 k€ par mois au T3 2026, en hausse chaque trimestre depuis un an. Le coût d'acquisition et son retour (14 mois selon le deck) ne sont pas documentés en data room.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-kpi",
+          "page": 3,
+          "quote": "Burn mensuel moyen du trimestre | 480 000 | 530 000 | 570 000 | 580 000 | 610 000",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "team",
+      "blocks": [
+       {
+        "text": "Deux cofondateurs détiennent 50 % du capital : Clémence Aubrac (28,5 %) et Yanis Morel (21,5 %).",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-captable",
+          "page": 1,
+          "quote": "Clémence Aubrac | 2 850 000 | 28,5",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-captable",
+          "page": 1,
+          "quote": "Yanis Morel | 2 150 000 | 21,5",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "La directrice financière a quitté la société le 30 juin 2026. Son remplacement n'est pas engagé, alors que le deck décrit une direction financière structurée.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "Le conseil prend acte du départ de Mme Inès Carval, directrice financière, effectif au 30 juin 2026.",
+          "kind": "text"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "key": "terms",
+      "blocks": [
+       {
+        "text": "Demande de la société : 30 M€ sur 120 M€ de pré-money, soit 10,3 fois l'ARR des abonnements.",
+        "bullet": false,
+        "sources": [
+         {
+          "docKey": "deck",
+          "page": 13,
+          "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+          "kind": "text"
+         },
+         {
+          "docKey": "dr-clients",
+          "page": 1,
+          "quote": "ARR abonnements SaaS total (euros) | 11 600 000",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Si le dossier devait être poursuivi : valorisation assise sur l'ARR des abonnements, recrutement d'un directeur financier en condition suspensive, audit indépendant des crédits, engagement sur un indicateur d'impact vérifié.",
+        "bullet": false,
+        "sources": []
+       }
+      ]
+     },
+     {
+      "key": "open_questions",
+      "blocks": [
+       {
+        "text": "Statut de certification des projets de déforestation évitée à date.",
+        "bullet": true,
+        "sources": []
+       },
+       {
+        "text": "Issue de la demande d'information reçue le 2 juin 2026.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-pv",
+          "page": 1,
+          "quote": "réception, le 2 juin 2026, d'une demande d'information",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Renouvellement de Groupe Marelec en mars 2027.",
+        "bullet": true,
+        "sources": [
+         {
+          "docKey": "dr-clients",
+          "page": 2,
+          "quote": "Groupe Marelec | 2 204 000 | Payant | 2027-03-31",
+          "kind": "text"
+         }
+        ]
+       },
+       {
+        "text": "Coût d'acquisition client et cycle de vente : non documentés.",
+        "bullet": true,
+        "sources": []
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "qa": [
+  {
+   "id": "oriel-q1",
+   "question": "Quel est l'ARR réellement récurrent d'Oriel à fin septembre 2026 ?",
+   "answerable": true,
+   "answer": "11,6 M€. C'est l'ARR des abonnements SaaS au T3 2026. Les 18,2 M€ du deck y ajoutent 6,6 M€ de volume de crédits annualisé, qui n'est pas un revenu récurrent.",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 1,
+     "quote": "ARR abonnements SaaS (fin de période) | 8 300 000 | 9 100 000 | 9 900 000 | 10 800 000 | 11 600 000",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-kpi",
+     "page": 1,
+     "quote": "Volume de crédits annualisé (trimestre x 4) | 1 200 000 | 3 600 000 | 4 800 000 | 5 800 000 | 6 600 000",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "11,6"
+   ]
+  },
+  {
+   "id": "oriel-q2",
+   "question": "Combien de clients paient un abonnement et quel est le poids du premier client ?",
+   "answerable": true,
+   "answer": "212 clients paient un abonnement, sur 340 comptes. Le premier client, Groupe Marelec, représente 19 % de l'ARR des abonnements (2,2 M€) ; les cinq premiers en représentent 41 %.",
+   "sources": [
+    {
+     "docKey": "dr-clients",
+     "page": 1,
+     "quote": "Clients payants (abonnement actif) | 212",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-clients",
+     "page": 1,
+     "quote": "Part du premier client dans l'ARR SaaS (%) | 19",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-clients",
+     "page": 2,
+     "quote": "Groupe Marelec | 2 204 000 | Payant | 2027-03-31",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "212",
+    "19"
+   ]
+  },
+  {
+   "id": "oriel-q31",
+   "question": "Qui compose l'équipe et quel est le parcours des cofondateurs ?",
+   "answerable": true,
+   "answer": "Trois dirigeants sont présentés. Clémence Aubrac, présidente et cofondatrice, vient de dix ans de conseil en stratégie climat. Yanis Morel, directeur technique et cofondateur, a dirigé la data d'un énergéticien européen. Hugo Lestrade, directeur des opérations, a dirigé le commerce d'un éditeur SaaS. Le deck évoque une direction financière sans nommer son responsable.",
+   "sources": [
+    {
+     "docKey": "deck",
+     "page": 11,
+     "quote": "Clémence Aubrac, présidente et cofondatrice",
+     "kind": "text"
+    },
+    {
+     "docKey": "deck",
+     "page": 11,
+     "quote": "Yanis Morel, directeur technique et cofondateur",
+     "kind": "text"
+    },
+    {
+     "docKey": "deck",
+     "page": 11,
+     "quote": "Une direction financière structurée pour accompagner l'hypercroissance.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "Aubrac",
+    "Morel"
+   ]
+  },
+  {
+   "id": "oriel-q32",
+   "question": "Qui sont les concurrents et qu'est-ce qui distingue la société ?",
+   "answerable": true,
+   "answer": "Le deck compare Oriel à trois familles d'acteurs : les éditeurs de comptabilité carbone, les courtiers en crédits carbone et les cabinets de conseil. Oriel se présente comme la seule à couvrir mesure, réduction et contribution. La comparaison est établie par la société et aucun concurrent n'est nommé.",
+   "sources": [
+    {
+     "docKey": "deck",
+     "page": 10,
+     "quote": "Une avance produit face à des concurrents fragmentés",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "courtiers"
+   ]
+  },
+  {
+   "id": "oriel-q33",
+   "question": "Quel est l'historique des levées et à quoi servira le tour ?",
+   "answerable": true,
+   "answer": "Amorçage de 2,5 M€ en 2020, puis Série A de 12 M€ en 2022 menée par Altiplano Capital. Le tour recherché est une Série B de 30 M€ sur 120 M€ de pré-money : 45 % pour l'Allemagne et le Benelux, 35 % pour le produit, 20 % pour la place de marché.",
+   "sources": [
+    {
+     "docKey": "deck",
+     "page": 12,
+     "quote": "amorçage de 2,5 M€ en 2020, Série A de 12 M€ en 2022 menée par Altiplano Capital",
+     "kind": "text"
+    },
+    {
+     "docKey": "deck",
+     "page": 13,
+     "quote": "Montant recherché : 30 M€, sur une valorisation pré-money de 120 M€.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "Altiplano",
+    "30 M€"
+   ]
+  },
+  {
+   "id": "oriel-q3",
+   "question": "Comment sont calculées les tonnes de CO2e évitées ?",
+   "answerable": true,
+   "answer": "Ce sont les crédits carbone vendus via la place de marché depuis 2020, cumulés : 2 410 000 crédits au 31 août 2026, un crédit comptant pour une tonne. Il n'y a ni analyse d'additionnalité propre ni vérification par un tiers.",
+   "sources": [
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "correspond au cumul des crédits carbone vendus via la place de marché depuis 2020",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "Les indicateurs d'impact n'ont pas fait l'objet d'une vérification par un tiers indépendant.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "crédits",
+    "2 410 000"
+   ]
+  },
+  {
+   "id": "oriel-q4",
+   "question": "De combien de mois de trésorerie la société dispose-t-elle ?",
+   "answerable": true,
+   "answer": "Environ dix mois hors nouvelle levée : 6,1 M€ de trésorerie au T3 2026 pour un burn de 610 k€ par mois. La ligne de dette de 6 M€ ne peut être tirée qu'après la Série B.",
+   "sources": [
+    {
+     "docKey": "dr-pv",
+     "page": 1,
+     "quote": "la société dispose d'environ dix mois de visibilité hors nouvelle levée",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-kpi",
+     "page": 3,
+     "quote": "Trésorerie disponible en fin de période | 12 900 000 | 11 300 000 | 9 600 000 | 7 900 000 | 6 100 000",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "dix mois",
+    "6,1"
+   ]
+  },
+  {
+   "id": "oriel-q5",
+   "question": "Qui est le directeur financier ?",
+   "answerable": true,
+   "answer": "Il n'y en a pas. La directrice financière, Inès Carval, a quitté la société le 30 juin 2026 ; son remplacement n'est pas engagé et la présidente assure l'intérim.",
+   "sources": [
+    {
+     "docKey": "dr-pv",
+     "page": 1,
+     "quote": "Le conseil prend acte du départ de Mme Inès Carval, directrice financière, effectif au 30 juin 2026.",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-pv",
+     "page": 1,
+     "quote": "Son remplacement n'est pas engagé à ce stade ; la présidente assure l'intérim.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "Carval",
+    "30 juin 2026"
+   ]
+  },
+  {
+   "id": "oriel-q6",
+   "question": "Quel est le coût d'acquisition client (CAC) d'Oriel ?",
+   "answerable": false,
+   "answer": "L'information n'est pas dans la data room. Le deck annonce un retour sur coût d'acquisition de 14 mois sans donner le CAC ni son mode de calcul. À demander : dépenses commerciales et marketing par trimestre et nombre de nouveaux clients payants.",
+   "sources": [],
+   "must_include": []
+  },
+  {
+   "id": "oriel-q7",
+   "question": "Quelle est la marge brute des abonnements SaaS ?",
+   "answerable": true,
+   "answer": "79 %, stable sur les cinq derniers trimestres. Le deck affiche 78 % sans préciser le périmètre.",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 1,
+     "quote": "Marge brute SaaS (%) | 79",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "79 %"
+   ]
+  },
+  {
+   "id": "oriel-q8",
+   "question": "Quel est le taux de commission d'Oriel sur les crédits carbone ?",
+   "answerable": true,
+   "answer": "12 % du volume de crédits revendus. Au T3 2026, cela représente 198 k€ de commission pour 1,65 M€ de volume.",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 1,
+     "quote": "Taux de commission moyen sur crédits (%) | 12",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-kpi",
+     "page": 1,
+     "quote": "Commission nette sur crédits du trimestre | 36 000 | 108 000 | 144 000 | 174 000 | 198 000",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "12 %"
+   ]
+  },
+  {
+   "id": "oriel-q9",
+   "question": "Quelle est la rétention nette des abonnements ?",
+   "answerable": true,
+   "answer": "104 % sur douze mois glissants au T3 2026, contre 107 % un an plus tôt. Les 128 % du deck incluent le volume de crédits.",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 2,
+     "quote": "Rétention nette abonnements SaaS, 12 mois glissants (%) | 107 | 106 | 105 | 104 | 104",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-kpi",
+     "page": 2,
+     "quote": "Rétention nette y compris volume de crédits (%) | 119 | 131 | 133 | 130 | 128",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "104 %"
+   ]
+  },
+  {
+   "id": "oriel-q10",
+   "question": "Quelle est la rétention brute des abonnements ?",
+   "answerable": true,
+   "answer": "89 % sur douze mois glissants au T3 2026, en baisse de deux points sur un an (91 % au T3 2025).",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 2,
+     "quote": "Rétention brute abonnements SaaS, 12 mois glissants (%) | 91 | 90 | 90 | 89 | 89",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "89 %"
+   ]
+  },
+  {
+   "id": "oriel-q11",
+   "question": "Combien de clients payants la société a-t-elle perdus sur douze mois ?",
+   "answerable": true,
+   "answer": "24 clients payants perdus sur douze mois glissants au T3 2026, contre 14 un an plus tôt.",
+   "sources": [
+    {
+     "docKey": "dr-kpi",
+     "page": 2,
+     "quote": "Clients payants perdus sur 12 mois glissants | 14 | 17 | 19 | 22 | 24",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "24"
+   ]
+  },
+  {
+   "id": "oriel-q12",
+   "question": "Quel est le chiffre d'affaires net de l'exercice 2025 ?",
+   "answerable": true,
+   "answer": "8 248 k€ en 2025, contre 5 651 k€ en 2024. Le deck annonce 9,7 M€ de revenus en y ajoutant le volume brut de crédits.",
+   "sources": [
+    {
+     "docKey": "dr-comptes",
+     "page": 1,
+     "quote": "Chiffre d'affaires net | 8 248 | 5 651",
+     "kind": "text"
+    },
+    {
+     "docKey": "deck",
+     "page": 4,
+     "quote": "Revenus 2025 : 9,7 M€.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "8 248"
+   ]
+  },
+  {
+   "id": "oriel-q13",
+   "question": "Quel est le résultat d'exploitation 2025 ?",
+   "answerable": true,
+   "answer": "Une perte d'exploitation de 5 894 k€ en 2025, contre 4 659 k€ en 2024.",
+   "sources": [
+    {
+     "docKey": "dr-comptes",
+     "page": 1,
+     "quote": "Résultat d'exploitation | -5 894 | -4 659",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "5 894"
+   ]
+  },
+  {
+   "id": "oriel-q14",
+   "question": "La ligne de dette de 6 M€ est-elle disponible aujourd'hui ?",
+   "answerable": true,
+   "answer": "Non. Son tirage est conditionné à une augmentation de capital d'au moins 20 M€ : elle ne peut être tirée qu'après la Série B.",
+   "sources": [
+    {
+     "docKey": "dr-comptes",
+     "page": 1,
+     "quote": "Son tirage est conditionné à la réalisation d'une augmentation de capital d'au moins 20 millions d'euros.",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-pv",
+     "page": 1,
+     "quote": "la ligne de dette de 6 M€ ne pourra être tirée qu'après la réalisation de la Série B",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "Non"
+   ]
+  },
+  {
+   "id": "oriel-q15",
+   "question": "Quelle part des crédits vendus vient de projets de déforestation évitée ?",
+   "answerable": true,
+   "answer": "61 % des crédits vendus depuis 2020, sous le standard Canopée. Viennent ensuite les énergies renouvelables (22 %) et les foyers de cuisson améliorés (11 %).",
+   "sources": [
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "Déforestation évitée (standard Canopée) | 61 %",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "Énergies renouvelables | 22 %",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "61 %"
+   ]
+  },
+  {
+   "id": "oriel-q16",
+   "question": "Les indicateurs d'impact ont-ils été vérifiés par un tiers ?",
+   "answerable": true,
+   "answer": "Non. La note méthodologique indique qu'ils n'ont pas fait l'objet d'une vérification par un tiers indépendant.",
+   "sources": [
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "Les indicateurs d'impact n'ont pas fait l'objet d'une vérification par un tiers indépendant.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "Non"
+   ]
+  },
+  {
+   "id": "oriel-q17",
+   "question": "Oriel a-t-elle réalisé son propre bilan GES ?",
+   "answerable": true,
+   "answer": "Non. La société n'a pas réalisé de bilan GES sur son propre périmètre ; un premier exercice est prévu en 2027.",
+   "sources": [
+    {
+     "docKey": "dr-impact",
+     "page": 1,
+     "quote": "Oriel n'a pas réalisé de bilan GES sur son propre périmètre. Un premier exercice est prévu en 2027.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "2027"
+   ]
+  },
+  {
+   "id": "oriel-q18",
+   "question": "Combien de clients utilisent le module de réduction ?",
+   "answerable": true,
+   "answer": "47 clients payants sur 212, soit 22 %. Tous utilisent le module de mesure, 77 % le module de contribution.",
+   "sources": [
+    {
+     "docKey": "dr-produit",
+     "page": 2,
+     "quote": "Réduction | 47 | 22 %",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-produit",
+     "page": 2,
+     "quote": "Contribution | 163 | 77 %",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "47",
+    "22 %"
+   ]
+  },
+  {
+   "id": "oriel-q19",
+   "question": "Quelles sont les conditions de résiliation des contrats clients ?",
+   "answerable": true,
+   "answer": "Le contrat type dure douze mois, renouvelable tacitement, mais chaque partie peut le résilier à tout moment avec un préavis de trois mois, sans indemnité.",
+   "sources": [
+    {
+     "docKey": "dr-contrat",
+     "page": 1,
+     "quote": "Chaque partie peut résilier le contrat à tout moment moyennant un préavis de trois mois, sans indemnité.",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-contrat",
+     "page": 1,
+     "quote": "Le contrat est conclu pour une durée initiale de douze mois, renouvelable par tacite reconduction.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "trois mois"
+   ]
+  },
+  {
+   "id": "oriel-q20",
+   "question": "Qui est responsable de la qualité des crédits carbone vendus ?",
+   "answerable": true,
+   "answer": "Le porteur de projet et le standard de certification. Le contrat type précise qu'Oriel agit en intermédiaire et ne garantit ni la qualité, ni la permanence, ni l'additionnalité des crédits.",
+   "sources": [
+    {
+     "docKey": "dr-contrat",
+     "page": 1,
+     "quote": "La qualité, la permanence et l'additionnalité des crédits relèvent de la seule responsabilité du porteur de projet et du standard de certification.",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "porteur de projet"
+   ]
+  },
+  {
+   "id": "oriel-q21",
+   "question": "Quelle part du capital détiennent les deux cofondateurs ?",
+   "answerable": true,
+   "answer": "50 % à eux deux : Clémence Aubrac détient 28,5 % et Yanis Morel 21,5 %.",
+   "sources": [
+    {
+     "docKey": "dr-captable",
+     "page": 1,
+     "quote": "Clémence Aubrac | 2 850 000 | 28,5",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-captable",
+     "page": 1,
+     "quote": "Yanis Morel | 2 150 000 | 21,5",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "28,5",
+    "21,5"
+   ]
+  },
+  {
+   "id": "oriel-q22",
+   "question": "Quelle part du capital détient Altiplano Capital ?",
+   "answerable": true,
+   "answer": "26 % du capital, acquis lors de la Série A.",
+   "sources": [
+    {
+     "docKey": "dr-captable",
+     "page": 1,
+     "quote": "Altiplano Capital (Série A) | 2 600 000 | 26",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "26 %"
+   ]
+  },
+  {
+   "id": "oriel-q23",
+   "question": "Quel ARR d'abonnements le business plan prévoit-il fin 2027 ?",
+   "answerable": true,
+   "answer": "19,5 M€ d'ARR d'abonnements fin 2027, après 12,6 M€ fin 2026, soit une croissance de 55 %.",
+   "sources": [
+    {
+     "docKey": "dr-bp",
+     "page": 1,
+     "quote": "ARR abonnements SaaS (fin d'année) | 12 600 000 | 19 500 000 | 28 000 000 | 37 000 000",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-bp",
+     "page": 2,
+     "quote": "Croissance annuelle de l'ARR SaaS 2027 (%) | 55",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "19,5"
+   ]
+  },
+  {
+   "id": "oriel-q24",
+   "question": "Quand la société prévoit-elle d'atteindre la rentabilité ?",
+   "answerable": true,
+   "answer": "Le deck annonce 2028. Le business plan prévoit encore une perte d'exploitation de 0,4 M€ en 2028 et un premier résultat positif de 3,9 M€ en 2029.",
+   "sources": [
+    {
+     "docKey": "deck",
+     "page": 12,
+     "quote": "Année de rentabilité",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-bp",
+     "page": 1,
+     "quote": "Résultat d'exploitation | -7 200 000 | -6 100 000 | -400 000 | 3 900 000",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "2029"
+   ]
+  },
+  {
+   "id": "oriel-q25",
+   "question": "Quand le contrat de Groupe Marelec arrive-t-il à échéance ?",
+   "answerable": true,
+   "answer": "Le 31 mars 2027. Groupe Marelec est le premier client, avec 2,2 M€ d'ARR.",
+   "sources": [
+    {
+     "docKey": "dr-clients",
+     "page": 2,
+     "quote": "Groupe Marelec | 2 204 000 | Payant | 2027-03-31",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "31 mars 2027"
+   ]
+  },
+  {
+   "id": "oriel-q26",
+   "question": "Combien de clients appartiennent à un groupe du SBF 120 ?",
+   "answerable": true,
+   "answer": "3 clients payants appartiennent à un groupe du SBF 120. 9 filiales de groupes du SBF 120 ont un compte gratuit. Le deck en annonce 12.",
+   "sources": [
+    {
+     "docKey": "dr-clients",
+     "page": 1,
+     "quote": "Clients appartenant à un groupe du SBF 120 | 3",
+     "kind": "text"
+    },
+    {
+     "docKey": "dr-clients",
+     "page": 1,
+     "quote": "Filiales de groupes du SBF 120 en compte gratuit | 9",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "3 clients payants"
+   ]
+  },
+  {
+   "id": "oriel-q27",
+   "question": "Une autorité de contrôle s'est-elle manifestée auprès de la société ?",
+   "answerable": true,
+   "answer": "Oui. Le 2 juin 2026, la société a reçu une demande d'information de l'autorité de contrôle de la consommation sur les allégations de neutralité carbone utilisées par certains clients.",
+   "sources": [
+    {
+     "docKey": "dr-pv",
+     "page": 1,
+     "quote": "d'une demande d'information de l'autorité de contrôle de la consommation portant sur les allégations de neutralité carbone",
+     "kind": "text"
+    }
+   ],
+   "must_include": [
+    "2 juin 2026"
+   ]
+  },
+  {
+   "id": "oriel-q28",
+   "question": "Quel est le score de satisfaction client (NPS) d'Oriel ?",
+   "answerable": false,
+   "answer": "L'information n'est pas dans la data room. Aucun document ne donne de mesure de satisfaction client. À demander : dernière enquête de satisfaction ou NPS par cohorte.",
+   "sources": [],
+   "must_include": []
+  },
+  {
+   "id": "oriel-q29",
+   "question": "Comment le revenu se répartit-il par pays ?",
+   "answerable": false,
+   "answer": "L'information n'est pas dans la data room. Les documents ne ventilent ni le chiffre d'affaires ni l'ARR par pays. À demander : ARR par pays de facturation.",
+   "sources": [],
+   "must_include": []
+  },
+  {
+   "id": "oriel-q30",
+   "question": "Quelle est la rémunération des dirigeants ?",
+   "answerable": false,
+   "answer": "L'information n'est pas dans la data room. Ni les comptes ni le procès-verbal du conseil ne détaillent la rémunération des dirigeants. À demander : annexe des comptes ou décisions du conseil sur les rémunérations.",
+   "sources": [],
+   "must_include": []
+  }
+ ],
+ "externalSources": [
+  {
+   "id": "dirigeant-aubrac",
+   "title": "Clémence Aubrac — profil",
+   "publisher": "Annuaire des dirigeants (source fictive)",
+   "kind": "base_ouverte",
+   "date": "2026-09-12",
+   "body": [
+    "Clémence Aubrac a été consultante puis associée en stratégie climat dans un cabinet de conseil de 2009 à 2019.",
+    "Elle a cofondé Oriel Carbon en 2019."
+   ]
+  },
+  {
+   "id": "dirigeant-morel",
+   "title": "Yanis Morel — profil",
+   "publisher": "Annuaire des dirigeants (source fictive)",
+   "kind": "base_ouverte",
+   "date": "2026-09-12",
+   "body": [
+    "Yanis Morel a dirigé l'équipe data d'un énergéticien européen de 2014 à 2019.",
+    "Il a cofondé Oriel Carbon en 2019 et en dirige la technique."
+   ]
+  },
+  {
+   "id": "concurrent-carbometrik",
+   "title": "Carbometrik — plateforme de comptabilité carbone",
+   "publisher": "carbometrik.example (site fictif)",
+   "kind": "site_tiers",
+   "date": "2026-10-02",
+   "body": [
+    "Carbometrik automatise le bilan carbone des entreprises de taille intermédiaire à partir de leurs données comptables.",
+    "La plateforme couvre les scopes 1, 2 et 3 et le reporting CSRD."
+   ]
+  },
+  {
+   "id": "concurrent-sobrio",
+   "title": "Sobrio — trajectoires de réduction",
+   "publisher": "sobrio.example (site fictif)",
+   "kind": "site_tiers",
+   "date": "2026-06-04",
+   "body": [
+    "Sobrio accompagne les ETI industrielles dans leurs plans de réduction des émissions, site par site.",
+    "Sobrio a annoncé une levée de 18 M€ en série B en mai 2026."
+   ]
+  },
+  {
+   "id": "etude-marche",
+   "title": "Logiciels de comptabilité carbone en Europe : marché et perspectives",
+   "publisher": "Cabinet Horizon Études (source fictive)",
+   "kind": "rapport",
+   "date": "2026-04-15",
+   "body": [
+    "Le marché européen des logiciels de comptabilité carbone vendus aux entreprises de 250 à 5 000 salariés est estimé à 1,1 Md€ en 2026.",
+    "La croissance annuelle attendue est de 24 % jusqu'en 2030.",
+    "L'estimation repose sur un sondage de 600 entreprises et sur les revenus publiés de 14 éditeurs ; elle exclut le conseil et les crédits carbone."
+   ]
+  },
+  {
+   "id": "levee-vertigo",
+   "title": "Vertigo Carbon lève 40 M€",
+   "publisher": "La Lettre du Carbone (presse fictive)",
+   "kind": "presse",
+   "date": "2026-03-03",
+   "body": [
+    "Vertigo Carbon, éditeur allemand de logiciels de comptabilité carbone, annonce une série C de 40 M€ menée par Nordlicht Ventures.",
+    "La société revendique 900 clients en Europe."
+   ]
+  },
+  {
+   "id": "levee-scopia",
+   "title": "Scopia boucle un tour d'amorçage de 6 M€",
+   "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+   "kind": "presse",
+   "date": "2026-07-08",
+   "body": [
+    "Scopia, start-up néerlandaise de mesure des émissions des fournisseurs, a levé 6 M€ en seed auprès de Canal Partners."
+   ]
+  },
+  {
+   "id": "greffe-2025",
+   "title": "Comptes annuels 2025 déposés — Oriel Carbon SAS",
+   "publisher": "Registre du commerce (source fictive)",
+   "kind": "registre",
+   "date": "2026-05-14",
+   "body": [
+    "Dépôt des comptes annuels de l'exercice clos le 31 décembre 2025.",
+    "Chiffre d'affaires net : 8 248 milliers d'euros. Résultat d'exploitation : -5 894 milliers d'euros.",
+    "Effectif moyen de l'exercice : 84 salariés."
+   ]
+  },
+  {
+   "id": "canopee-suspension",
+   "title": "Le standard Canopée suspend deux projets de déforestation évitée",
+   "publisher": "La Lettre du Carbone (presse fictive)",
+   "kind": "presse",
+   "date": "2026-03-13",
+   "body": [
+    "Le standard Canopée a annoncé le 12 mars 2026 la suspension de la certification de deux projets de déforestation évitée, après une revue de leurs scénarios de référence.",
+    "Les crédits déjà émis par ces projets ne peuvent plus être présentés comme certifiés tant que la suspension n'est pas levée.",
+    "Plusieurs places de marché européennes distribuaient ces crédits, dont Oriel Carbon."
+   ]
+  },
+  {
+   "id": "marelec-cp",
+   "title": "Groupe Marelec déploie un outil de mesure carbone sur ses 40 sites",
+   "publisher": "Groupe Marelec — communiqué (source fictive)",
+   "kind": "site_tiers",
+   "date": "2025-11-20",
+   "body": [
+    "Groupe Marelec annonce avoir retenu la plateforme Oriel Carbon pour mesurer les émissions de ses 40 sites industriels.",
+    "Le contrat est conclu pour trois ans."
+   ]
+  },
+  {
+   "id": "effectif-base",
+   "title": "Fiche entreprise — Oriel Carbon",
+   "publisher": "Annuaire ouvert des entreprises (source fictive)",
+   "kind": "base_ouverte",
+   "date": "2026-10-01",
+   "body": [
+    "Tranche d'effectif déclarée : 50 à 99 salariés.",
+    "Siège : Lyon. Création : 2019. Présidente : Clémence Aubrac."
+   ]
+  },
+  {
+   "id": "sbf-revue",
+   "title": "Climat : quels outils utilisent les grands groupes ?",
+   "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+   "kind": "presse",
+   "date": "2026-06-30",
+   "body": [
+    "Notre recensement des outils de mesure carbone déclarés par les groupes du SBF 120 dans leurs rapports de durabilité identifie trois groupes clients d'Oriel Carbon.",
+    "D'autres groupes mentionnent des tests en cours, sans contrat."
+   ]
+  },
+  {
+   "id": "observatoire",
+   "title": "Crédits vendus et émissions évitées : ne pas confondre",
+   "publisher": "Observatoire de la contribution carbone (source fictive)",
+   "kind": "rapport",
+   "date": "2026-02-10",
+   "body": [
+    "Un crédit carbone vendu ne peut être assimilé à une tonne de CO2e évitée par l'intermédiaire qui le distribue.",
+    "L'intermédiaire ne peut revendiquer que les émissions évitées attribuables à sa propre activité, démontrées par une méthode publique et vérifiées par un tiers."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "c-revenus",
+   "claim": "Revenus 2025 : 9,7 M€.",
+   "category": "finance",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 4,
+    "quote": "Revenus 2025 : 9,7 M€.",
+    "kind": "text"
+   },
+   "status": "contredite",
+   "explanation": "Les comptes déposés font état d'un chiffre d'affaires net de 8,2 M€. L'écart correspond au volume brut de crédits, qui n'est pas un revenu de la société.",
+   "external": [
+    {
+     "title": "Comptes annuels 2025 déposés — Oriel Carbon SAS",
+     "publisher": "Registre du commerce (source fictive)",
+     "url": "/sources/oriel/greffe-2025",
+     "date": "2026-05-14",
+     "excerpt": "Chiffre d'affaires net : 8 248 milliers d'euros."
+    }
+   ]
+  },
+  {
+   "id": "c-credits",
+   "claim": "100 % de crédits certifiés.",
+   "category": "impact",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 8,
+    "quote": "Crédits certifiés",
+    "kind": "text"
+   },
+   "status": "contredite",
+   "explanation": "Le standard Canopée a suspendu deux projets le 12 mars 2026 ; les crédits correspondants ne peuvent plus être présentés comme certifiés, et Oriel les distribuait.",
+   "external": [
+    {
+     "title": "Le standard Canopée suspend deux projets de déforestation évitée",
+     "publisher": "La Lettre du Carbone (presse fictive)",
+     "url": "/sources/oriel/canopee-suspension",
+     "date": "2026-03-13",
+     "excerpt": "Les crédits déjà émis par ces projets ne peuvent plus être présentés comme certifiés tant que la suspension n'est pas levée."
+    }
+   ]
+  },
+  {
+   "id": "c-tonnes",
+   "claim": "2,4 Mt de CO2e évitées depuis 2020.",
+   "category": "impact",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 8,
+    "quote": "CO2e évitées depuis 2020",
+    "kind": "text"
+   },
+   "status": "contredite",
+   "explanation": "Le chiffre correspond à des crédits vendus. Un intermédiaire ne peut pas revendiquer comme émissions évitées les crédits qu'il distribue.",
+   "external": [
+    {
+     "title": "Crédits vendus et émissions évitées : ne pas confondre",
+     "publisher": "Observatoire de la contribution carbone (source fictive)",
+     "url": "/sources/oriel/observatoire",
+     "date": "2026-02-10",
+     "excerpt": "Un crédit carbone vendu ne peut être assimilé à une tonne de CO2e évitée par l'intermédiaire qui le distribue."
+    }
+   ]
+  },
+  {
+   "id": "c-sbf",
+   "claim": "12 groupes du SBF 120 parmi les clients.",
+   "category": "clients",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 4,
+    "quote": "340 clients, dont 12 groupes du SBF 120.",
+    "kind": "text"
+   },
+   "status": "contredite",
+   "explanation": "Un recensement des rapports de durabilité identifie trois groupes clients. Les autres mentions concernent des tests sans contrat.",
+   "external": [
+    {
+     "title": "Climat : quels outils utilisent les grands groupes ?",
+     "publisher": "Les Cahiers de la Finance Durable (presse fictive)",
+     "url": "/sources/oriel/sbf-revue",
+     "date": "2026-06-30",
+     "excerpt": "identifie trois groupes clients d'Oriel Carbon"
+    }
+   ]
+  },
+  {
+   "id": "c-marelec",
+   "claim": "Groupe Marelec est client.",
+   "category": "clients",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 7,
+    "quote": "Groupe Marelec, Transports Vauban, Laiteries du Haut-Forez, Assurances Méridia, Cimenterie de l'Arc.",
+    "kind": "text"
+   },
+   "status": "confirmee",
+   "explanation": "Le client a lui-même annoncé le déploiement, pour trois ans.",
+   "external": [
+    {
+     "title": "Groupe Marelec déploie un outil de mesure carbone sur ses 40 sites",
+     "publisher": "Groupe Marelec — communiqué (source fictive)",
+     "url": "/sources/oriel/marelec-cp",
+     "date": "2025-11-20",
+     "excerpt": "Groupe Marelec annonce avoir retenu la plateforme Oriel Carbon pour mesurer les émissions de ses 40 sites industriels."
+    }
+   ]
+  },
+  {
+   "id": "c-effectif",
+   "claim": "96 collaborateurs.",
+   "category": "equipe",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 11,
+    "quote": "Une équipe complète, 96 collaborateurs",
+    "kind": "text"
+   },
+   "status": "confirmee",
+   "explanation": "Cohérent avec la tranche d'effectif déclarée (50 à 99 salariés) et l'effectif moyen 2025 de 84 salariés.",
+   "external": [
+    {
+     "title": "Fiche entreprise — Oriel Carbon",
+     "publisher": "Annuaire ouvert des entreprises (source fictive)",
+     "url": "/sources/oriel/effectif-base",
+     "date": "2026-10-01",
+     "excerpt": "Tranche d'effectif déclarée : 50 à 99 salariés."
+    }
+   ]
+  },
+  {
+   "id": "c-marche",
+   "claim": "Marché de 9 Md€ en Europe d'ici 2030.",
+   "category": "marche",
+   "deck_source": {
+    "docKey": "deck",
+    "page": 9,
+    "quote": "Un marché de 9 Md€ en Europe d'ici 2030",
+    "kind": "text"
+   },
+   "status": "non_verifiable",
+   "explanation": "Aucune source publique ne reprend ce chiffre. Le deck indique qu'il s'agit d'estimations de la société.",
+   "external": []
+  }
+ ],
+ "portfolio": null,
+ "deepDives": [
+  {
+   "target": "flag:arr-gonfle",
+   "conclusion": "L'écart de 6,6 M€ entre l'ARR du deck et l'ARR des abonnements s'explique intégralement par le volume de crédits annualisé. Ce volume a quintuplé en un an et explique à lui seul la croissance de 92 % affichée.",
+   "blocks": [
+    {
+     "text": "Au T3 2026, le deck affiche 18,2 M€. L'export de KPI décompose : 11,6 M€ d'abonnements et 6,6 M€ de volume de crédits annualisé.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-kpi",
+       "page": 1,
+       "quote": "Indicateur « ARR » du deck (SaaS + volume annualisé) | 9 500 000 | 12 700 000 | 14 700 000 | 16 600 000 | 18 200 000",
+       "kind": "text"
+      }
+     ]
+    },
+    {
+     "text": "Un an plus tôt, le volume annualisé était de 1,2 M€. Il est passé à 6,6 M€, soit une multiplication par 5,5, quand les abonnements progressaient de 40 %.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-kpi",
+       "page": 1,
+       "quote": "Volume de crédits annualisé (trimestre x 4) | 1 200 000 | 3 600 000 | 4 800 000 | 5 800 000 | 6 600 000",
+       "kind": "text"
+      }
+     ]
+    },
+    {
+     "text": "Sur ce volume, la société ne perçoit que 12 % : 198 k€ de commission au T3 2026, soit 0,8 M€ annualisé.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-kpi",
+       "page": 1,
+       "quote": "Commission nette sur crédits du trimestre | 36 000 | 108 000 | 144 000 | 174 000 | 198 000",
+       "kind": "text"
+      }
+     ]
+    },
+    {
+     "text": "Un ARR économiquement défendable serait donc de l'ordre de 12,4 M€ (11,6 M€ d'abonnements et 0,8 M€ de commissions annualisées), sous réserve que ces commissions soient jugées récurrentes.",
+     "bullet": false,
+     "sources": []
+    },
+    {
+     "text": "Le conseil d'administration a lui-même relevé la dépendance croissante à ce volume non récurrent.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-pv",
+       "page": 1,
+       "quote": "Le conseil relève que la croissance repose de plus en plus sur le volume de crédits, par nature non récurrent.",
+       "kind": "text"
+      }
+     ]
+    }
+   ],
+   "next_steps": [
+    "Demander le détail mensuel du volume de crédits par client.",
+    "Recalculer la valorisation sur 11,6 M€ et sur 12,4 M€.",
+    "Vérifier si les investisseurs existants ont reçu le même indicateur dans les reportings trimestriels."
+   ]
+  },
+  {
+   "target": "impact:kpi-tonnes",
+   "conclusion": "L'indicateur n'est pas réparable par un simple changement de libellé. Un indicateur d'impact attribuable devrait partir des réductions mesurées chez les clients, que la société ne suit pas aujourd'hui.",
+   "blocks": [
+    {
+     "text": "La société compte un crédit vendu pour une tonne évitée, quelle que soit la nature du projet.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-impact",
+       "page": 1,
+       "quote": "Un crédit est compté pour une tonne de CO2e, quelle que soit la nature du projet sous-jacent.",
+       "kind": "text"
+      }
+     ]
+    },
+    {
+     "text": "La plateforme calcule pourtant le bilan carbone des 212 clients payants : la donnée de base d'un indicateur de réduction existe.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-impact",
+       "page": 1,
+       "quote": "La plateforme calcule le bilan carbone de chaque client payant.",
+       "kind": "text"
+      }
+     ]
+    },
+    {
+     "text": "Seuls 47 clients ont saisi un plan de réduction, et aucune consolidation des réductions n'est faite.",
+     "bullet": false,
+     "sources": [
+      {
+       "docKey": "dr-impact",
+       "page": 1,
+       "quote": "Sur les 212 clients payants, 47 ont saisi un plan de réduction dans l'outil.",
+       "kind": "text"
+      }
+     ]
+    }
+   ],
+   "next_steps": [
+    "Demander les bilans successifs des clients présents depuis plus de deux ans.",
+    "Proposer un indicateur : variation des émissions à périmètre constant des clients actifs.",
+    "Exiger une vérification par un tiers avant toute reprise dans un reporting du fonds."
+   ]
+  }
+ ],
+ "team": {
+  "comments": [
+   {
+    "target": "flag:arr-gonfle",
+    "by": "associate",
+    "text": "J'ai refait le calcul à partir de l'onglet Revenus récurrents : l'écart est exactement le volume de crédits x 4. Je le remonte à la présidente demain.",
+    "daysAgo": 3
+   },
+   {
+    "target": "flag:arr-gonfle",
+    "by": "partner",
+    "text": "Si elle confirme, on ne discute plus que sur 11,6 M€. Prépare un prix sur cette base.",
+    "daysAgo": 2
+   },
+   {
+    "target": "flag:impact-declaratif",
+    "by": "impact",
+    "text": "Inutilisable dans notre reporting d'impact tant qu'on n'a pas une mesure de réduction chez les clients.",
+    "daysAgo": 2
+   },
+   {
+    "target": "memo:terms",
+    "by": "partner",
+    "text": "À ce prix et avec dix mois de cash, ils ont plus besoin de nous que l'inverse.",
+    "daysAgo": 1
+   },
+   {
+    "target": "fiche:nrr",
+    "by": "analyste",
+    "text": "Qu'est-ce que tu penses du NRR à 104 % sur les abonnements ? Pour moi on est sous le niveau attendu d'une Série B.",
+    "daysAgo": 1
+   },
+   {
+    "target": "fiche:nrr",
+    "by": "associate",
+    "text": "D'accord avec toi. Et la rétention brute est à 89 % : la base s'érode. Je le mets dans les risques du mémo.",
+    "daysAgo": 1
+   }
+  ],
+  "tasks": [
+   {
+    "title": "Obtenir la liste des projets de crédits et leur statut de certification",
+    "assignee": "impact",
+    "dueInDays": 3,
+    "target": "impact:risk-credits"
+   },
+   {
+    "title": "Recalculer la valorisation sur l'ARR des abonnements",
+    "assignee": "associate",
+    "dueInDays": 2,
+    "target": "flag:arr-gonfle"
+   },
+   {
+    "title": "Appeler Altiplano Capital (investisseur de Série A) pour un retour sur la gouvernance",
+    "assignee": "partner",
+    "dueInDays": 5
+   },
+   {
+    "title": "Vérifier le contrat Groupe Marelec et sa clause de renouvellement",
+    "assignee": "analyste",
+    "dueInDays": 4,
+    "done": true,
+    "target": "flag:clients"
+   }
+  ],
+  "opinions": [
+   {
+    "by": "analyste",
+    "text": "Quatre métriques clés du deck ne tiennent pas face aux pièces. Je ne présenterais pas en comité en l'état.",
+    "daysAgo": 2
+   },
+   {
+    "by": "impact",
+    "text": "La mesure d'impact repose sur leur propre méthode, sans revue externe. Il faut la revue avant de s'engager.",
+    "daysAgo": 1
+   },
+   {
+    "by": "partner",
+    "text": "Le produit tient et les clients restent. Je veux l'ARR recalculé avant de trancher.",
+    "daysAgo": 1
+   }
+  ]
+ }
+}

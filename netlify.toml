@@ -1,0 +1,16 @@
+# Static tour of Worms on Netlify (https://worms-demo.netlify.app).
+# Every push to main rebuilds the self-contained page (artifact/build.ts): no server, no database,
+# fictional sample data.
+[build]
+  command = "npm run artifact -- artifact/dist/index.html --page"
+  publish = "artifact/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # The repository holds a Next.js app: keep Netlify from plugging in its Next runtime.
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

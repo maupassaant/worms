@@ -1,0 +1,43 @@
+# Worms in one command:  docker compose up
+# Then http://localhost:3000 — works without any key (demo mode).
+# To connect a model: ANTHROPIC_API_KEY=… docker compose up   (or a .env file next to this one)
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: worms
+      POSTGRES_PASSWORD: worms
+      POSTGRES_DB: worms
+    volumes:
+      - worms-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U worms -d worms"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Local credentials of the Postgres container above, not exposed outside the compose network.
+      DATABASE_URL: postgres://worms:worms@db:5432/worms
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      VOYAGE_API_KEY: ${VOYAGE_API_KEY:-}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      WORMS_MODEL_FAST: ${WORMS_MODEL_FAST:-claude-haiku-5-5}
+      WORMS_MODEL_SMART: ${WORMS_MODEL_SMART:-claude-opus-5-5}
+      # Another fund configuration, relative to the app folder (e.g. config/examples/acme-ventures.json).
+      WORMS_FUND_CONFIG: ${WORMS_FUND_CONFIG:-}
+    ports:
+      - "3000:3000"
+    volumes:
+      - worms-data:/data
+      # Your materials, read on first start (see materials/README.md).
+      - ./materials:/app/materials:ro
+
+volumes:
+  worms-db:
+  worms-data:

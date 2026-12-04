@@ -1,0 +1,20 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.*.local
+.data
+storage
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+coverage
+/screenshots
+artifact/dist
+
+# Passation entre sessions (régénérée à chaque fois)
+passation/
+passation.zip
+src/i18n/strings.json
+src/i18n/demo-strings.json

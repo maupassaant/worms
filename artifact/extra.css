@@ -1,0 +1,12 @@
+/* Règles propres à la visite (page autonome) : gouttières, barre latérale repliée sur téléphone, panneaux flottants. */
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--ink); font-family: var(--ff-sans); font-size: var(--fs-base); line-height: 22px; }
+.gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 900px) { .gutter-main { padding-left: max(40px, env(safe-area-inset-left, 0px)); padding-right: max(40px, env(safe-area-inset-right, 0px)); } }
+@media (min-width: 1536px) { .gutter-main { padding-left: 56px; padding-right: 56px; } }
+@media (min-width: 1920px) { .gutter-main { padding-left: 80px; padding-right: 80px; } }
+.pop { position: fixed; z-index: 60; }
+.drawer { top: calc(12px + env(safe-area-inset-top, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); }
+.toast { right: max(20px, env(safe-area-inset-right, 0px)); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+.scroll-x { overflow-x: auto; }
+input[type="range"] { accent-color: var(--green); }

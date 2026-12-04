@@ -1,0 +1,378 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@layer base {
+  html {
+    interpolate-size: allow-keywords;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--ff-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "cv11";
+  }
+  body {
+    min-height: 100dvh;
+    background: var(--bg);
+    font-size: var(--fs-base);
+    line-height: 22px;
+  }
+  /* Soulignés : trait de marque, décalé du texte. */
+  a {
+    text-decoration-color: var(--brand);
+    text-underline-offset: 3px;
+  }
+  *,
+  *::before,
+  *::after {
+    border-color: var(--line);
+  }
+  ::selection {
+    background: var(--brand-tint);
+    color: var(--ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+    border-radius: var(--r-xs);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: var(--weight-strong);
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  /* Barres de défilement discrètes */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+  }
+}
+
+@layer components {
+  /* Chiffres tabulaires : toutes les données financières */
+  .tnum {
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum", "lnum";
+  }
+  .label {
+    font-size: var(--fs-2xs);
+    line-height: 16px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+  .prose-worms {
+    font-size: 15px;
+    line-height: 26px;
+    color: var(--ink);
+    max-width: 72ch;
+  }
+  .prose-worms p + p {
+    margin-top: 12px;
+  }
+  .prose-worms ul {
+    margin: 8px 0;
+    padding-left: 18px;
+    list-style: disc;
+  }
+  .prose-worms li + li {
+    margin-top: 4px;
+  }
+  .prose-worms strong {
+    font-weight: var(--weight-strong);
+  }
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface-sunken);
+    border-radius: var(--r-sm);
+  }
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, var(--surface-raised), transparent);
+    opacity: 0.7;
+    animation: shimmer 1.4s var(--curve-in-out) infinite;
+  }
+  .caret::after {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 15px;
+    margin-left: 2px;
+    vertical-align: -2px;
+    background: var(--green);
+    border-radius: 1px;
+    animation: blink 1s steps(2) infinite;
+  }
+  /*
+   * Sources au survol : la marque de source ne se montre que lorsque l'on survole
+   * l'affirmation (ou qu'on y arrive au clavier). La place est réservée, rien ne bouge.
+   * Sur un écran tactile, elle reste visible, discrète. Une affirmation NON vérifiée
+   * garde sa marque visible en permanence.
+   */
+  .src {
+    opacity: 0;
+    transition: opacity var(--dur-fast) var(--curve-out);
+  }
+  [data-src]:hover .src,
+  [data-src]:focus-within .src,
+  .src:hover,
+  .src:focus-within,
+  .show-src .src,
+  .src[data-open="true"],
+  .src[data-alert="true"] {
+    opacity: 1;
+  }
+  @media (hover: none) {
+    .src {
+      opacity: 0.75;
+    }
+  }
+  /* Actions secondaires d'un bloc : visibles au survol seulement. */
+  .on-hover {
+    opacity: 0;
+    transition: opacity var(--dur-fast) var(--curve-out);
+  }
+  [data-src]:hover .on-hover,
+  [data-src]:focus-within .on-hover,
+  .on-hover:focus-within {
+    opacity: 1;
+  }
+  @media (hover: none) {
+    .on-hover {
+      opacity: 1;
+    }
+  }
+  /* Titre de page : un filet de marque sous le titre. */
+  .page-title {
+    position: relative;
+  }
+  .page-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -12px;
+    width: 28px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--brand);
+  }
+  /* Curseurs (simple ou double) : piste en creux, segment retenu au rouge de marque. */
+  .slider {
+    position: relative;
+    height: 22px;
+  }
+  .slider-track,
+  .slider-fill {
+    position: absolute;
+    top: 50%;
+    height: 4px;
+    transform: translateY(-50%);
+    border-radius: 999px;
+  }
+  .slider-track {
+    left: 0;
+    right: 0;
+    background: var(--surface-sunken);
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .slider-fill {
+    background: var(--brand);
+  }
+  .slider input[type="range"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 22px;
+    margin: 0;
+    background: none;
+    pointer-events: none;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+  .slider input[type="range"]::-webkit-slider-thumb {
+    pointer-events: auto;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: var(--surface-raised);
+    border: 1.5px solid var(--ink);
+    box-shadow: var(--elev-1);
+    cursor: grab;
+  }
+  .slider input[type="range"]::-moz-range-thumb {
+    pointer-events: auto;
+    width: 15px;
+    height: 15px;
+    border-radius: 999px;
+    background: var(--surface-raised);
+    border: 1.5px solid var(--ink);
+    box-shadow: var(--elev-1);
+    cursor: grab;
+  }
+  .slider input[type="range"]:focus-visible {
+    outline: none;
+  }
+  .slider input[type="range"]:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+  }
+  .slider input[type="range"]:focus-visible::-moz-range-thumb {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+  }
+  /* Champ de texte qui grandit avec sa réponse. */
+  .field-sizing {
+    field-sizing: content;
+    min-height: 84px;
+  }
+  /* Blocs repliables : ouverture douce quand le navigateur le permet. */
+  details.fold > summary {
+    list-style: none;
+    cursor: pointer;
+  }
+  details.fold > summary::-webkit-details-marker {
+    display: none;
+  }
+  details.fold .chev {
+    transition: transform var(--dur-base) var(--curve-out);
+  }
+  details.fold[open] > summary .chev {
+    transform: rotate(90deg);
+  }
+  details.fold::details-content {
+    block-size: 0;
+    overflow: clip;
+    opacity: 0;
+    transition: block-size var(--dur-slow) var(--curve-out), opacity var(--dur-base) var(--curve-out), content-visibility var(--dur-slow) allow-discrete;
+  }
+  details.fold[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+  mark.cite {
+    background: var(--green-tint);
+    color: inherit;
+    border-radius: 3px;
+    padding: 1px 2px;
+    box-shadow: 0 0 0 1px var(--green-line);
+  }
+}
+
+/*
+ * Finitions de marque, hors couches : elles l'emportent sur la couleur d'origine des icônes.
+ * Chevron d'un bloc déplié.
+ */
+details.fold[open] > summary .chev {
+  color: var(--brand);
+}
+
+/* Anglais : la page attend sa traduction avant de s'afficher (quelques images). */
+html[data-i18n-pending] body {
+  visibility: hidden;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility animate-fade-up {
+  animation: fade-up var(--dur-slow) var(--curve-out) both;
+}
+@utility animate-fade-in {
+  animation: fade-in var(--dur-base) var(--curve-out) both;
+}
+@utility animate-pop-in {
+  animation: pop-in var(--dur-base) var(--curve-out) both;
+}
+@utility transition-base {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--curve-out);
+}
+
+/* Transitions de page continues (View Transitions API, repli silencieux ailleurs) */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--dur-base);
+  animation-timing-function: var(--curve-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

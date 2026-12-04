@@ -1,0 +1,1 @@
+ALTER TABLE "inbound_emails" ADD COLUMN "assigned_to" text;

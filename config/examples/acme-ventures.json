@@ -1,0 +1,78 @@
+{
+  "$schema": "../fund.schema.json",
+  "name": "Acme Ventures",
+  "locale": "en",
+  "logo": {
+    "src": "acme-ventures-logo.svg",
+    "alt": "Acme Ventures"
+  },
+  "theme": {
+    "light": {
+      "brand": "#0f766e",
+      "brandSolid": "#0f766e"
+    },
+    "dark": {
+      "brand": "#4fb3a6"
+    }
+  },
+  "vehicles": [
+    {
+      "key": "acme-ii",
+      "name": "Acme Ventures II",
+      "vintage": 2026,
+      "currency": "USD",
+      "status": "actif",
+      "committedM": 250,
+      "period": "2026 – 2031",
+      "thesis": {
+        "stages": [
+          "B",
+          "C",
+          "D"
+        ],
+        "ticketMin": 5,
+        "ticketMax": 30,
+        "geographies": [
+          "Europe"
+        ],
+        "sectors": [
+          "industrie",
+          "construction",
+          "agrifood",
+          "environnement",
+          "sante",
+          "inclusion"
+        ]
+      },
+      "thesisPublished": true,
+      "sourceUrl": "",
+      "sourceLabel": ""
+    },
+    {
+      "key": "acme-i",
+      "name": "Acme Ventures I",
+      "vintage": 2016,
+      "currency": "USD",
+      "status": "actif",
+      "committedM": 120,
+      "period": "2016 – 2021",
+      "thesis": {
+        "stages": [
+          "B",
+          "C",
+          "D"
+        ],
+        "ticketMin": 10,
+        "ticketMax": 40,
+        "geographies": [
+          "Europe",
+          "États-Unis"
+        ],
+        "sectors": []
+      },
+      "thesisPublished": false,
+      "sourceUrl": "",
+      "sourceLabel": ""
+    }
+  ]
+}

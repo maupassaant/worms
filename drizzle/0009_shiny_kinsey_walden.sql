@@ -1,0 +1,1 @@
+ALTER TABLE "deals" ADD COLUMN "ticket_meur" double precision;

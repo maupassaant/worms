@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/maupassaant/worms/config/fund.schema.json",
+  "title": "Worms fund configuration",
+  "description": "One file sets the fund's name, default language, logo, brand colours and starting vehicles. See docs/configuration.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "vehicles"],
+  "$defs": {
+    "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "description": "A colour written #rrggbb." },
+    "brandColors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brand"],
+      "properties": {
+        "brand": { "$ref": "#/$defs/color", "description": "Brand accent: logo head, top rule, active marker, title rule, hovers. Never carries meaning." },
+        "brandSolid": { "$ref": "#/$defs/color", "description": "Fill that carries text: white text in light mode, near-black text in dark mode. Defaults to brand (light) or a lighter brand (dark)." },
+        "brandInk": { "$ref": "#/$defs/color", "description": "Text in the brand colour. Defaults to brand mixed with the text colour." },
+        "brandTint": { "$ref": "#/$defs/color", "description": "Pale background: text selection, counters. Defaults to brand mixed with the page background." },
+        "brandLine": { "$ref": "#/$defs/color", "description": "Border on hover. Defaults to brand mixed with the page background." }
+      }
+    }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "Name of the management company, shown in the sidebar. A partner can rename it in the app; the app value then wins." },
+    "locale": { "enum": ["en", "fr"], "default": "en", "description": "Interface language when a person has not chosen one." },
+    "logo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src"],
+      "description": "The fund's logo, shown next to its name. The Worms logo stays the product mark.",
+      "properties": {
+        "src": { "type": "string", "pattern": "\\.(svg|png|jpe?g|webp)$", "description": "Path to the image, relative to this file." },
+        "alt": { "type": "string", "description": "Alternative text. Defaults to the fund name." }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Brand colours. Omit to keep the neutral graphite accent. Without dark values, the light brand is reused and lightened for the dark theme.",
+      "properties": {
+        "light": { "$ref": "#/$defs/brandColors" },
+        "dark": { "$ref": "#/$defs/brandColors" }
+      }
+    },
+    "vehicles": {
+      "type": "array",
+      "description": "Vehicles created on first start. Later vehicles are created in the app and live in the database.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "name", "vintage", "currency", "status", "committedM", "period", "thesis", "thesisPublished"],
+        "properties": {
+          "key": { "type": "string", "pattern": "^[a-z0-9-]+$", "description": "Stable identifier, used in URLs." },
+          "name": { "type": "string", "minLength": 2, "maxLength": 80 },
+          "vintage": { "type": ["integer", "null"], "description": "Vintage year." },
+          "currency": { "enum": ["EUR", "USD", "GBP", "CHF"] },
+          "status": { "enum": ["actif", "levee", "historique"], "description": "actif: investing; levee: fundraising; historique: closed to new deals." },
+          "committedM": { "type": ["number", "null"], "description": "Committed capital, in millions of the vehicle's currency." },
+          "period": { "type": "string", "description": "Investment period, free text, e.g. \"2026 – 2031\"." },
+          "thesis": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["stages", "ticketMin", "ticketMax", "geographies", "sectors"],
+            "properties": {
+              "stages": { "type": "array", "items": { "enum": ["Seed", "A", "B", "C", "D", "E"] } },
+              "ticketMin": { "type": ["number", "null"], "description": "Smallest ticket, in millions." },
+              "ticketMax": { "type": ["number", "null"], "description": "Largest ticket, in millions." },
+              "geographies": { "type": "array", "items": { "type": "string" } },
+              "sectors": { "type": "array", "items": { "type": "string" }, "description": "Sector keys from src/lib/thesis.ts (THEMES)." }
+            }
+          },
+          "thesisPublished": { "type": "boolean", "description": "A published thesis checks every deal proposed to the vehicle." },
+          "sourceUrl": { "type": "string", "description": "Optional public source for the committed capital and vintage." },
+          "sourceLabel": { "type": "string" }
+        }
+      }
+    }
+  }
+}
